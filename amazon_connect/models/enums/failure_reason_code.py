@@ -1,0 +1,25 @@
+from enum import Enum
+from typing import Annotated, TypeAlias
+
+from ...core import open_enum_validator
+
+
+class FailureReasonCode(str, Enum):
+    """Reason code for the failure."""
+
+    INVALID_ATTRIBUTE_KEY = "INVALID_ATTRIBUTE_KEY"
+    INVALID_CUSTOMER_ENDPOINT = "INVALID_CUSTOMER_ENDPOINT"
+    INVALID_SYSTEM_ENDPOINT = "INVALID_SYSTEM_ENDPOINT"
+    INVALID_QUEUE = "INVALID_QUEUE"
+    INVALID_OUTBOUND_STRATEGY = "INVALID_OUTBOUND_STRATEGY"
+    MISSING_CAMPAIGN = "MISSING_CAMPAIGN"
+    MISSING_CUSTOMER_ENDPOINT = "MISSING_CUSTOMER_ENDPOINT"
+    MISSING_QUEUE_ID_AND_SYSTEM_ENDPOINT = "MISSING_QUEUE_ID_AND_SYSTEM_ENDPOINT"
+    REQUEST_THROTTLED = "REQUEST_THROTTLED"
+    IDEMPOTENCY_EXCEPTION = "IDEMPOTENCY_EXCEPTION"
+    INTERNAL_ERROR = "INTERNAL_ERROR"
+
+    __str__ = str.__str__
+
+
+FailureReasonCodeOrStr: TypeAlias = Annotated[FailureReasonCode | str, open_enum_validator(FailureReasonCode)]

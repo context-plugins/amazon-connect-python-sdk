@@ -1,0 +1,44 @@
+from enum import Enum
+from typing import Annotated, TypeAlias
+
+from ...core import open_enum_validator
+
+
+class NameHistoricalMetric(str, Enum):
+    """The name of the metric. Following is a list of each supported metric mapped to the UI name, linked to a detailed
+    description in the Connect Customer Administrator Guide. ABANDON_TIME Unit: SECONDS Statistic: AVG UI name: Average
+    queue abandon time AFTER_CONTACT_WORK_TIME Unit: SECONDS Statistic: AVG UI name: After contact work time
+    API_CONTACTS_HANDLED Unit: COUNT Statistic: SUM UI name: API contacts handled AVG_HOLD_TIME Unit: SECONDS Statistic:
+    AVG UI name: Average customer hold time CALLBACK_CONTACTS_HANDLED Unit: COUNT Statistic: SUM UI name: Callback
+    contacts handled CONTACTS_ABANDONED Un"""
+
+    CONTACTS_QUEUED = "CONTACTS_QUEUED"
+    CONTACTS_HANDLED = "CONTACTS_HANDLED"
+    CONTACTS_ABANDONED = "CONTACTS_ABANDONED"
+    CONTACTS_CONSULTED = "CONTACTS_CONSULTED"
+    CONTACTS_AGENT_HUNG_UP_FIRST = "CONTACTS_AGENT_HUNG_UP_FIRST"
+    CONTACTS_HANDLED_INCOMING = "CONTACTS_HANDLED_INCOMING"
+    CONTACTS_HANDLED_OUTBOUND = "CONTACTS_HANDLED_OUTBOUND"
+    CONTACTS_HOLD_ABANDONS = "CONTACTS_HOLD_ABANDONS"
+    CONTACTS_TRANSFERRED_IN = "CONTACTS_TRANSFERRED_IN"
+    CONTACTS_TRANSFERRED_OUT = "CONTACTS_TRANSFERRED_OUT"
+    CONTACTS_TRANSFERRED_IN_FROM_QUEUE = "CONTACTS_TRANSFERRED_IN_FROM_QUEUE"
+    CONTACTS_TRANSFERRED_OUT_FROM_QUEUE = "CONTACTS_TRANSFERRED_OUT_FROM_QUEUE"
+    CONTACTS_MISSED = "CONTACTS_MISSED"
+    CALLBACK_CONTACTS_HANDLED = "CALLBACK_CONTACTS_HANDLED"
+    API_CONTACTS_HANDLED = "API_CONTACTS_HANDLED"
+    OCCUPANCY = "OCCUPANCY"
+    HANDLE_TIME = "HANDLE_TIME"
+    AFTER_CONTACT_WORK_TIME = "AFTER_CONTACT_WORK_TIME"
+    QUEUED_TIME = "QUEUED_TIME"
+    ABANDON_TIME = "ABANDON_TIME"
+    QUEUE_ANSWER_TIME = "QUEUE_ANSWER_TIME"
+    HOLD_TIME = "HOLD_TIME"
+    INTERACTION_TIME = "INTERACTION_TIME"
+    INTERACTION_AND_HOLD_TIME = "INTERACTION_AND_HOLD_TIME"
+    SERVICE_LEVEL = "SERVICE_LEVEL"
+
+    __str__ = str.__str__
+
+
+NameHistoricalMetricOrStr: TypeAlias = Annotated[NameHistoricalMetric | str, open_enum_validator(NameHistoricalMetric)]

@@ -1,0 +1,35 @@
+from enum import Enum
+from typing import Annotated, TypeAlias
+
+from ...core import open_enum_validator
+
+
+class Salesforce(str, Enum):
+    """The operation to be performed on the provided Salesforce source fields."""
+
+    PROJECTION = "PROJECTION"
+    LESS_THAN = "LESS_THAN"
+    CONTAINS = "CONTAINS"
+    GREATER_THAN = "GREATER_THAN"
+    BETWEEN = "BETWEEN"
+    LESS_THAN_OR_EQUAL_TO = "LESS_THAN_OR_EQUAL_TO"
+    GREATER_THAN_OR_EQUAL_TO = "GREATER_THAN_OR_EQUAL_TO"
+    EQUAL_TO = "EQUAL_TO"
+    NOT_EQUAL_TO = "NOT_EQUAL_TO"
+    ADDITION = "ADDITION"
+    MULTIPLICATION = "MULTIPLICATION"
+    DIVISION = "DIVISION"
+    SUBTRACTION = "SUBTRACTION"
+    MASK_ALL = "MASK_ALL"
+    MASK_FIRST_N = "MASK_FIRST_N"
+    MASK_LAST_N = "MASK_LAST_N"
+    VALIDATE_NON_NULL = "VALIDATE_NON_NULL"
+    VALIDATE_NON_ZERO = "VALIDATE_NON_ZERO"
+    VALIDATE_NON_NEGATIVE = "VALIDATE_NON_NEGATIVE"
+    VALIDATE_NUMERIC = "VALIDATE_NUMERIC"
+    NO_OP = "NO_OP"
+
+    __str__ = str.__str__
+
+
+SalesforceOrStr: TypeAlias = Annotated[Salesforce | str, open_enum_validator(Salesforce)]

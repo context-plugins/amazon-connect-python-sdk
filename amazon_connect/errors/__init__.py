@@ -1,0 +1,2772 @@
+from .activate_evaluation_form_error import ActivateEvaluationFormErrorBody, activate_evaluation_form_error_mapper
+from .add_profile_key_error import AddProfileKeyErrorBody, add_profile_key_error_mapper
+from .associate_analytics_data_set_error import (
+    AssociateAnalyticsDataSetErrorBody,
+    associate_analytics_data_set_error_mapper,
+)
+from .associate_approved_origin_error import AssociateApprovedOriginErrorBody, associate_approved_origin_error_mapper
+from .associate_bot_error import AssociateBotErrorBody, associate_bot_error_mapper
+from .associate_contact_with_user_error import (
+    AssociateContactWithUserErrorBody,
+    associate_contact_with_user_error_mapper,
+)
+from .associate_default_vocabulary_error import (
+    AssociateDefaultVocabularyErrorBody,
+    associate_default_vocabulary_error_mapper,
+)
+from .associate_email_address_alias_error import (
+    AssociateEmailAddressAliasErrorBody,
+    associate_email_address_alias_error_mapper,
+)
+from .associate_flow_error import AssociateFlowErrorBody, associate_flow_error_mapper
+from .associate_fraudster_error import AssociateFraudsterErrorBody, associate_fraudster_error_mapper
+from .associate_hours_of_operations_error import (
+    AssociateHoursOfOperationsErrorBody,
+    associate_hours_of_operations_error_mapper,
+)
+from .associate_instance_storage_config_error import (
+    AssociateInstanceStorageConfigErrorBody,
+    associate_instance_storage_config_error_mapper,
+)
+from .associate_lambda_function_error import AssociateLambdaFunctionErrorBody, associate_lambda_function_error_mapper
+from .associate_lex_bot_error import AssociateLexBotErrorBody, associate_lex_bot_error_mapper
+from .associate_phone_number_contact_flow_error import (
+    AssociatePhoneNumberContactFlowErrorBody,
+    associate_phone_number_contact_flow_error_mapper,
+)
+from .associate_queue_email_addresses_error import (
+    AssociateQueueEmailAddressesErrorBody,
+    associate_queue_email_addresses_error_mapper,
+)
+from .associate_queue_quick_connects_error import (
+    AssociateQueueQuickConnectsErrorBody,
+    associate_queue_quick_connects_error_mapper,
+)
+from .associate_routing_profile_queues_error import (
+    AssociateRoutingProfileQueuesErrorBody,
+    associate_routing_profile_queues_error_mapper,
+)
+from .associate_security_key_error import AssociateSecurityKeyErrorBody, associate_security_key_error_mapper
+from .associate_security_profiles_error import (
+    AssociateSecurityProfilesErrorBody,
+    associate_security_profiles_error_mapper,
+)
+from .associate_stream_for_segments_error import (
+    AssociateStreamForSegmentsErrorBody,
+    associate_stream_for_segments_error_mapper,
+)
+from .associate_traffic_distribution_group_user_error import (
+    AssociateTrafficDistributionGroupUserErrorBody,
+    associate_traffic_distribution_group_user_error_mapper,
+)
+from .associate_user_proficiencies_error import (
+    AssociateUserProficienciesErrorBody,
+    associate_user_proficiencies_error_mapper,
+)
+from .associate_workspace_error import AssociateWorkspaceErrorBody, associate_workspace_error_mapper
+from .batch_associate_analytics_data_set_error import (
+    BatchAssociateAnalyticsDataSetErrorBody,
+    batch_associate_analytics_data_set_error_mapper,
+)
+from .batch_create_data_table_value_error import (
+    BatchCreateDataTableValueErrorBody,
+    batch_create_data_table_value_error_mapper,
+)
+from .batch_create_related_item_error import BatchCreateRelatedItemErrorBody, batch_create_related_item_error_mapper
+from .batch_delete_data_table_value_error import (
+    BatchDeleteDataTableValueErrorBody,
+    batch_delete_data_table_value_error_mapper,
+)
+from .batch_describe_data_table_value_error import (
+    BatchDescribeDataTableValueErrorBody,
+    batch_describe_data_table_value_error_mapper,
+)
+from .batch_disassociate_analytics_data_set_error import (
+    BatchDisassociateAnalyticsDataSetErrorBody,
+    batch_disassociate_analytics_data_set_error_mapper,
+)
+from .batch_get_attached_file_metadata_error import (
+    BatchGetAttachedFileMetadataErrorBody,
+    batch_get_attached_file_metadata_error_mapper,
+)
+from .batch_get_calculated_attribute_for_profile_error import (
+    BatchGetCalculatedAttributeForProfileErrorBody,
+    batch_get_calculated_attribute_for_profile_error_mapper,
+)
+from .batch_get_case_rule_error import BatchGetCaseRuleErrorBody, batch_get_case_rule_error_mapper
+from .batch_get_field_error import BatchGetFieldErrorBody, batch_get_field_error_mapper
+from .batch_get_flow_association_error import BatchGetFlowAssociationErrorBody, batch_get_flow_association_error_mapper
+from .batch_get_profile_error import BatchGetProfileErrorBody, batch_get_profile_error_mapper
+from .batch_put_contact_error import BatchPutContactErrorBody, batch_put_contact_error_mapper
+from .batch_put_field_options_error import BatchPutFieldOptionsErrorBody, batch_put_field_options_error_mapper
+from .batch_put_profile_object_error import BatchPutProfileObjectErrorBody, batch_put_profile_object_error_mapper
+from .batch_update_case_error import BatchUpdateCaseErrorBody, batch_update_case_error_mapper
+from .batch_update_data_table_value_error import (
+    BatchUpdateDataTableValueErrorBody,
+    batch_update_data_table_value_error_mapper,
+)
+from .cancel_participant_authentication_error import (
+    CancelParticipantAuthenticationErrorBody,
+    cancel_participant_authentication_error_mapper,
+)
+from .claim_phone_number_error import ClaimPhoneNumberErrorBody, claim_phone_number_error_mapper
+from .complete_attached_file_upload_error import (
+    CompleteAttachedFileUploadErrorBody,
+    complete_attached_file_upload_error_mapper,
+)
+from .complete_attachment_upload_error import CompleteAttachmentUploadErrorBody, complete_attachment_upload_error_mapper
+from .create_agent_status_error import CreateAgentStatusErrorBody, create_agent_status_error_mapper
+from .create_application_error import CreateApplicationErrorBody, create_application_error_mapper
+from .create_attached_file_error import CreateAttachedFileErrorBody, create_attached_file_error_mapper
+from .create_auth_code_error import CreateAuthCodeErrorBody, create_auth_code_error_mapper
+from .create_calculated_attribute_definition_error import (
+    CreateCalculatedAttributeDefinitionErrorBody,
+    create_calculated_attribute_definition_error_mapper,
+)
+from .create_campaign1_error import CreateCampaign1ErrorBody, create_campaign1_error_mapper
+from .create_campaign_error import CreateCampaignErrorBody, create_campaign_error_mapper
+from .create_case_error import CreateCaseErrorBody, create_case_error_mapper
+from .create_case_rule_error import CreateCaseRuleErrorBody, create_case_rule_error_mapper
+from .create_contact_error import CreateContactErrorBody, create_contact_error_mapper
+from .create_contact_flow_alias_error import CreateContactFlowAliasErrorBody, create_contact_flow_alias_error_mapper
+from .create_contact_flow_error import CreateContactFlowErrorBody, create_contact_flow_error_mapper
+from .create_contact_flow_module_alias_error import (
+    CreateContactFlowModuleAliasErrorBody,
+    create_contact_flow_module_alias_error_mapper,
+)
+from .create_contact_flow_module_error import CreateContactFlowModuleErrorBody, create_contact_flow_module_error_mapper
+from .create_contact_flow_module_version_error import (
+    CreateContactFlowModuleVersionErrorBody,
+    create_contact_flow_module_version_error_mapper,
+)
+from .create_contact_flow_version_error import (
+    CreateContactFlowVersionErrorBody,
+    create_contact_flow_version_error_mapper,
+)
+from .create_data_integration_association_error import (
+    CreateDataIntegrationAssociationErrorBody,
+    create_data_integration_association_error_mapper,
+)
+from .create_data_integration_error import CreateDataIntegrationErrorBody, create_data_integration_error_mapper
+from .create_data_table_attribute_error import (
+    CreateDataTableAttributeErrorBody,
+    create_data_table_attribute_error_mapper,
+)
+from .create_data_table_error import CreateDataTableErrorBody, create_data_table_error_mapper
+from .create_domain_amazon_connect_service_domain_api_error import (
+    CreateDomainAmazonConnectServiceDomainApiErrorBody,
+    create_domain_amazon_connect_service_domain_api_error_mapper,
+)
+from .create_domain_amazon_connect_service_domain_api_variant_athcqd_error import (
+    CreateDomainAmazonConnectServiceDomainApiVariantAthcqdErrorBody,
+    create_domain_amazon_connect_service_domain_api_variant_athcqd_error_mapper,
+)
+from .create_domain_error import CreateDomainErrorBody, create_domain_error_mapper
+from .create_domain_layout_error import CreateDomainLayoutErrorBody, create_domain_layout_error_mapper
+from .create_email_address_error import CreateEmailAddressErrorBody, create_email_address_error_mapper
+from .create_evaluation_form_error import CreateEvaluationFormErrorBody, create_evaluation_form_error_mapper
+from .create_event_integration_error import CreateEventIntegrationErrorBody, create_event_integration_error_mapper
+from .create_event_stream_error import CreateEventStreamErrorBody, create_event_stream_error_mapper
+from .create_event_trigger_error import CreateEventTriggerErrorBody, create_event_trigger_error_mapper
+from .create_extraction_definition_error import (
+    CreateExtractionDefinitionErrorBody,
+    create_extraction_definition_error_mapper,
+)
+from .create_field_error import CreateFieldErrorBody, create_field_error_mapper
+from .create_hours_of_operation_error import CreateHoursOfOperationErrorBody, create_hours_of_operation_error_mapper
+from .create_hours_of_operation_override_error import (
+    CreateHoursOfOperationOverrideErrorBody,
+    create_hours_of_operation_override_error_mapper,
+)
+from .create_instance_error import CreateInstanceErrorBody, create_instance_error_mapper
+from .create_integration_association_error import (
+    CreateIntegrationAssociationErrorBody,
+    create_integration_association_error_mapper,
+)
+from .create_integration_workflow_error import (
+    CreateIntegrationWorkflowErrorBody,
+    create_integration_workflow_error_mapper,
+)
+from .create_layout_error import CreateLayoutErrorBody, create_layout_error_mapper
+from .create_metric_error import CreateMetricErrorBody, create_metric_error_mapper
+from .create_notification_error import CreateNotificationErrorBody, create_notification_error_mapper
+from .create_participant_connection_error import (
+    CreateParticipantConnectionErrorBody,
+    create_participant_connection_error_mapper,
+)
+from .create_participant_error import CreateParticipantErrorBody, create_participant_error_mapper
+from .create_persistent_contact_association_error import (
+    CreatePersistentContactAssociationErrorBody,
+    create_persistent_contact_association_error_mapper,
+)
+from .create_predefined_attribute_error import (
+    CreatePredefinedAttributeErrorBody,
+    create_predefined_attribute_error_mapper,
+)
+from .create_profile_error import CreateProfileErrorBody, create_profile_error_mapper
+from .create_prompt_error import CreatePromptErrorBody, create_prompt_error_mapper
+from .create_push_notification_registration_error import (
+    CreatePushNotificationRegistrationErrorBody,
+    create_push_notification_registration_error_mapper,
+)
+from .create_queue_error import CreateQueueErrorBody, create_queue_error_mapper
+from .create_quick_connect_error import CreateQuickConnectErrorBody, create_quick_connect_error_mapper
+from .create_recommender_error import CreateRecommenderErrorBody, create_recommender_error_mapper
+from .create_recommender_filter_error import CreateRecommenderFilterErrorBody, create_recommender_filter_error_mapper
+from .create_recommender_schema_error import CreateRecommenderSchemaErrorBody, create_recommender_schema_error_mapper
+from .create_related_item_error import CreateRelatedItemErrorBody, create_related_item_error_mapper
+from .create_routing_profile_error import CreateRoutingProfileErrorBody, create_routing_profile_error_mapper
+from .create_rule_error import CreateRuleErrorBody, create_rule_error_mapper
+from .create_security_profile_error import CreateSecurityProfileErrorBody, create_security_profile_error_mapper
+from .create_segment_definition_error import CreateSegmentDefinitionErrorBody, create_segment_definition_error_mapper
+from .create_segment_estimate_error import CreateSegmentEstimateErrorBody, create_segment_estimate_error_mapper
+from .create_segment_snapshot_error import CreateSegmentSnapshotErrorBody, create_segment_snapshot_error_mapper
+from .create_task_template_error import CreateTaskTemplateErrorBody, create_task_template_error_mapper
+from .create_template_error import CreateTemplateErrorBody, create_template_error_mapper
+from .create_test_case_error import CreateTestCaseErrorBody, create_test_case_error_mapper
+from .create_traffic_distribution_group_error import (
+    CreateTrafficDistributionGroupErrorBody,
+    create_traffic_distribution_group_error_mapper,
+)
+from .create_upload_job_error import CreateUploadJobErrorBody, create_upload_job_error_mapper
+from .create_use_case_error import CreateUseCaseErrorBody, create_use_case_error_mapper
+from .create_user_error import CreateUserErrorBody, create_user_error_mapper
+from .create_user_hierarchy_group_error import (
+    CreateUserHierarchyGroupErrorBody,
+    create_user_hierarchy_group_error_mapper,
+)
+from .create_view_error import CreateViewErrorBody, create_view_error_mapper
+from .create_view_version_error import CreateViewVersionErrorBody, create_view_version_error_mapper
+from .create_vocabulary_error import CreateVocabularyErrorBody, create_vocabulary_error_mapper
+from .create_watchlist_error import CreateWatchlistErrorBody, create_watchlist_error_mapper
+from .create_workspace_error import CreateWorkspaceErrorBody, create_workspace_error_mapper
+from .create_workspace_page_error import CreateWorkspacePageErrorBody, create_workspace_page_error_mapper
+from .deactivate_evaluation_form_error import DeactivateEvaluationFormErrorBody, deactivate_evaluation_form_error_mapper
+from .delete_application_error import DeleteApplicationErrorBody, delete_application_error_mapper
+from .delete_attached_file_error import DeleteAttachedFileErrorBody, delete_attached_file_error_mapper
+from .delete_calculated_attribute_definition_error import (
+    DeleteCalculatedAttributeDefinitionErrorBody,
+    delete_calculated_attribute_definition_error_mapper,
+)
+from .delete_campaign1_error import DeleteCampaign1ErrorBody, delete_campaign1_error_mapper
+from .delete_campaign_channel_subtype_config_error import (
+    DeleteCampaignChannelSubtypeConfigErrorBody,
+    delete_campaign_channel_subtype_config_error_mapper,
+)
+from .delete_campaign_communication_limits_error import (
+    DeleteCampaignCommunicationLimitsErrorBody,
+    delete_campaign_communication_limits_error_mapper,
+)
+from .delete_campaign_communication_time_error import (
+    DeleteCampaignCommunicationTimeErrorBody,
+    delete_campaign_communication_time_error_mapper,
+)
+from .delete_campaign_entry_limits_error import (
+    DeleteCampaignEntryLimitsErrorBody,
+    delete_campaign_entry_limits_error_mapper,
+)
+from .delete_campaign_error import DeleteCampaignErrorBody, delete_campaign_error_mapper
+from .delete_case_error import DeleteCaseErrorBody, delete_case_error_mapper
+from .delete_case_rule_error import DeleteCaseRuleErrorBody, delete_case_rule_error_mapper
+from .delete_connect_instance_config_amazon_connect_service_config_api_error import (
+    DeleteConnectInstanceConfigAmazonConnectServiceConfigApiErrorBody,
+    delete_connect_instance_config_amazon_connect_service_config_api_error_mapper,
+)
+from .delete_connect_instance_config_error import (
+    DeleteConnectInstanceConfigErrorBody,
+    delete_connect_instance_config_error_mapper,
+)
+from .delete_connect_instance_integration_error import (
+    DeleteConnectInstanceIntegrationErrorBody,
+    delete_connect_instance_integration_error_mapper,
+)
+from .delete_contact_data_error import DeleteContactDataErrorBody, delete_contact_data_error_mapper
+from .delete_contact_evaluation_error import DeleteContactEvaluationErrorBody, delete_contact_evaluation_error_mapper
+from .delete_contact_flow_alias_error import DeleteContactFlowAliasErrorBody, delete_contact_flow_alias_error_mapper
+from .delete_contact_flow_error import DeleteContactFlowErrorBody, delete_contact_flow_error_mapper
+from .delete_contact_flow_module_alias_error import (
+    DeleteContactFlowModuleAliasErrorBody,
+    delete_contact_flow_module_alias_error_mapper,
+)
+from .delete_contact_flow_module_error import DeleteContactFlowModuleErrorBody, delete_contact_flow_module_error_mapper
+from .delete_contact_flow_module_version_error import (
+    DeleteContactFlowModuleVersionErrorBody,
+    delete_contact_flow_module_version_error_mapper,
+)
+from .delete_contact_flow_version_error import (
+    DeleteContactFlowVersionErrorBody,
+    delete_contact_flow_version_error_mapper,
+)
+from .delete_data_integration_error import DeleteDataIntegrationErrorBody, delete_data_integration_error_mapper
+from .delete_data_table_attribute_error import (
+    DeleteDataTableAttributeErrorBody,
+    delete_data_table_attribute_error_mapper,
+)
+from .delete_data_table_error import DeleteDataTableErrorBody, delete_data_table_error_mapper
+from .delete_domain_amazon_connect_service_domain_api_error import (
+    DeleteDomainAmazonConnectServiceDomainApiErrorBody,
+    delete_domain_amazon_connect_service_domain_api_error_mapper,
+)
+from .delete_domain_amazon_connect_service_domain_api_post_error import (
+    DeleteDomainAmazonConnectServiceDomainApiPostErrorBody,
+    delete_domain_amazon_connect_service_domain_api_post_error_mapper,
+)
+from .delete_domain_error import DeleteDomainErrorBody, delete_domain_error_mapper
+from .delete_domain_layout_error import DeleteDomainLayoutErrorBody, delete_domain_layout_error_mapper
+from .delete_domain_object_type_error import DeleteDomainObjectTypeErrorBody, delete_domain_object_type_error_mapper
+from .delete_email_address_error import DeleteEmailAddressErrorBody, delete_email_address_error_mapper
+from .delete_evaluation_form_error import DeleteEvaluationFormErrorBody, delete_evaluation_form_error_mapper
+from .delete_event_integration_error import DeleteEventIntegrationErrorBody, delete_event_integration_error_mapper
+from .delete_event_stream_error import DeleteEventStreamErrorBody, delete_event_stream_error_mapper
+from .delete_event_trigger_error import DeleteEventTriggerErrorBody, delete_event_trigger_error_mapper
+from .delete_extraction_definition_error import (
+    DeleteExtractionDefinitionErrorBody,
+    delete_extraction_definition_error_mapper,
+)
+from .delete_field_error import DeleteFieldErrorBody, delete_field_error_mapper
+from .delete_fraudster_error import DeleteFraudsterErrorBody, delete_fraudster_error_mapper
+from .delete_hours_of_operation_error import DeleteHoursOfOperationErrorBody, delete_hours_of_operation_error_mapper
+from .delete_hours_of_operation_override_error import (
+    DeleteHoursOfOperationOverrideErrorBody,
+    delete_hours_of_operation_override_error_mapper,
+)
+from .delete_instance_error import DeleteInstanceErrorBody, delete_instance_error_mapper
+from .delete_instance_onboarding_job1_error import (
+    DeleteInstanceOnboardingJob1ErrorBody,
+    delete_instance_onboarding_job1_error_mapper,
+)
+from .delete_instance_onboarding_job_error import (
+    DeleteInstanceOnboardingJobErrorBody,
+    delete_instance_onboarding_job_error_mapper,
+)
+from .delete_integration_association_error import (
+    DeleteIntegrationAssociationErrorBody,
+    delete_integration_association_error_mapper,
+)
+from .delete_integration_error import DeleteIntegrationErrorBody, delete_integration_error_mapper
+from .delete_layout_error import DeleteLayoutErrorBody, delete_layout_error_mapper
+from .delete_metric_error import DeleteMetricErrorBody, delete_metric_error_mapper
+from .delete_notification_error import DeleteNotificationErrorBody, delete_notification_error_mapper
+from .delete_predefined_attribute_error import (
+    DeletePredefinedAttributeErrorBody,
+    delete_predefined_attribute_error_mapper,
+)
+from .delete_profile_error import DeleteProfileErrorBody, delete_profile_error_mapper
+from .delete_profile_key_error import DeleteProfileKeyErrorBody, delete_profile_key_error_mapper
+from .delete_profile_object_error import DeleteProfileObjectErrorBody, delete_profile_object_error_mapper
+from .delete_profile_object_type_error import DeleteProfileObjectTypeErrorBody, delete_profile_object_type_error_mapper
+from .delete_prompt_error import DeletePromptErrorBody, delete_prompt_error_mapper
+from .delete_push_notification_registration_error import (
+    DeletePushNotificationRegistrationErrorBody,
+    delete_push_notification_registration_error_mapper,
+)
+from .delete_queue_error import DeleteQueueErrorBody, delete_queue_error_mapper
+from .delete_quick_connect_error import DeleteQuickConnectErrorBody, delete_quick_connect_error_mapper
+from .delete_recommender_error import DeleteRecommenderErrorBody, delete_recommender_error_mapper
+from .delete_recommender_filter_error import DeleteRecommenderFilterErrorBody, delete_recommender_filter_error_mapper
+from .delete_recommender_schema_error import DeleteRecommenderSchemaErrorBody, delete_recommender_schema_error_mapper
+from .delete_related_item_error import DeleteRelatedItemErrorBody, delete_related_item_error_mapper
+from .delete_routing_profile_error import DeleteRoutingProfileErrorBody, delete_routing_profile_error_mapper
+from .delete_rule_error import DeleteRuleErrorBody, delete_rule_error_mapper
+from .delete_security_profile_error import DeleteSecurityProfileErrorBody, delete_security_profile_error_mapper
+from .delete_segment_definition_error import DeleteSegmentDefinitionErrorBody, delete_segment_definition_error_mapper
+from .delete_segment_subscription_error import (
+    DeleteSegmentSubscriptionErrorBody,
+    delete_segment_subscription_error_mapper,
+)
+from .delete_session_error import DeleteSessionErrorBody, delete_session_error_mapper
+from .delete_speaker_error import DeleteSpeakerErrorBody, delete_speaker_error_mapper
+from .delete_task_template_error import DeleteTaskTemplateErrorBody, delete_task_template_error_mapper
+from .delete_template_error import DeleteTemplateErrorBody, delete_template_error_mapper
+from .delete_test_case_error import DeleteTestCaseErrorBody, delete_test_case_error_mapper
+from .delete_traffic_distribution_group_error import (
+    DeleteTrafficDistributionGroupErrorBody,
+    delete_traffic_distribution_group_error_mapper,
+)
+from .delete_use_case_error import DeleteUseCaseErrorBody, delete_use_case_error_mapper
+from .delete_user_error import DeleteUserErrorBody, delete_user_error_mapper
+from .delete_user_hierarchy_group_error import (
+    DeleteUserHierarchyGroupErrorBody,
+    delete_user_hierarchy_group_error_mapper,
+)
+from .delete_view_error import DeleteViewErrorBody, delete_view_error_mapper
+from .delete_view_version_error import DeleteViewVersionErrorBody, delete_view_version_error_mapper
+from .delete_vocabulary_error import DeleteVocabularyErrorBody, delete_vocabulary_error_mapper
+from .delete_watchlist_error import DeleteWatchlistErrorBody, delete_watchlist_error_mapper
+from .delete_workflow_error import DeleteWorkflowErrorBody, delete_workflow_error_mapper
+from .delete_workspace_error import DeleteWorkspaceErrorBody, delete_workspace_error_mapper
+from .delete_workspace_media_error import DeleteWorkspaceMediaErrorBody, delete_workspace_media_error_mapper
+from .delete_workspace_page_error import DeleteWorkspacePageErrorBody, delete_workspace_page_error_mapper
+from .describe_agent_status_error import DescribeAgentStatusErrorBody, describe_agent_status_error_mapper
+from .describe_attached_files_configuration_error import (
+    DescribeAttachedFilesConfigurationErrorBody,
+    describe_attached_files_configuration_error_mapper,
+)
+from .describe_authentication_profile_error import (
+    DescribeAuthenticationProfileErrorBody,
+    describe_authentication_profile_error_mapper,
+)
+from .describe_campaign1_error import DescribeCampaign1ErrorBody, describe_campaign1_error_mapper
+from .describe_campaign_error import DescribeCampaignErrorBody, describe_campaign_error_mapper
+from .describe_contact_error import DescribeContactErrorBody, describe_contact_error_mapper
+from .describe_contact_evaluation_error import (
+    DescribeContactEvaluationErrorBody,
+    describe_contact_evaluation_error_mapper,
+)
+from .describe_contact_flow_alias_error import (
+    DescribeContactFlowAliasErrorBody,
+    describe_contact_flow_alias_error_mapper,
+)
+from .describe_contact_flow_error import DescribeContactFlowErrorBody, describe_contact_flow_error_mapper
+from .describe_contact_flow_module_alias_error import (
+    DescribeContactFlowModuleAliasErrorBody,
+    describe_contact_flow_module_alias_error_mapper,
+)
+from .describe_contact_flow_module_error import (
+    DescribeContactFlowModuleErrorBody,
+    describe_contact_flow_module_error_mapper,
+)
+from .describe_data_table_attribute_error import (
+    DescribeDataTableAttributeErrorBody,
+    describe_data_table_attribute_error_mapper,
+)
+from .describe_data_table_error import DescribeDataTableErrorBody, describe_data_table_error_mapper
+from .describe_domain_error import DescribeDomainErrorBody, describe_domain_error_mapper
+from .describe_email_address_error import DescribeEmailAddressErrorBody, describe_email_address_error_mapper
+from .describe_evaluation_form_error import DescribeEvaluationFormErrorBody, describe_evaluation_form_error_mapper
+from .describe_extraction_definition_error import (
+    DescribeExtractionDefinitionErrorBody,
+    describe_extraction_definition_error_mapper,
+)
+from .describe_fraudster_error import DescribeFraudsterErrorBody, describe_fraudster_error_mapper
+from .describe_fraudster_registration_job_error import (
+    DescribeFraudsterRegistrationJobErrorBody,
+    describe_fraudster_registration_job_error_mapper,
+)
+from .describe_hours_of_operation_error import (
+    DescribeHoursOfOperationErrorBody,
+    describe_hours_of_operation_error_mapper,
+)
+from .describe_hours_of_operation_override_error import (
+    DescribeHoursOfOperationOverrideErrorBody,
+    describe_hours_of_operation_override_error_mapper,
+)
+from .describe_instance_attribute_error import (
+    DescribeInstanceAttributeErrorBody,
+    describe_instance_attribute_error_mapper,
+)
+from .describe_instance_error import DescribeInstanceErrorBody, describe_instance_error_mapper
+from .describe_instance_storage_config_error import (
+    DescribeInstanceStorageConfigErrorBody,
+    describe_instance_storage_config_error_mapper,
+)
+from .describe_metric_error import DescribeMetricErrorBody, describe_metric_error_mapper
+from .describe_notification_error import DescribeNotificationErrorBody, describe_notification_error_mapper
+from .describe_phone_number_error import DescribePhoneNumberErrorBody, describe_phone_number_error_mapper
+from .describe_predefined_attribute_error import (
+    DescribePredefinedAttributeErrorBody,
+    describe_predefined_attribute_error_mapper,
+)
+from .describe_prompt_error import DescribePromptErrorBody, describe_prompt_error_mapper
+from .describe_queue_error import DescribeQueueErrorBody, describe_queue_error_mapper
+from .describe_quick_connect_error import DescribeQuickConnectErrorBody, describe_quick_connect_error_mapper
+from .describe_routing_profile_error import DescribeRoutingProfileErrorBody, describe_routing_profile_error_mapper
+from .describe_rule_error import DescribeRuleErrorBody, describe_rule_error_mapper
+from .describe_security_profile_error import DescribeSecurityProfileErrorBody, describe_security_profile_error_mapper
+from .describe_speaker_enrollment_job_error import (
+    DescribeSpeakerEnrollmentJobErrorBody,
+    describe_speaker_enrollment_job_error_mapper,
+)
+from .describe_speaker_error import DescribeSpeakerErrorBody, describe_speaker_error_mapper
+from .describe_test_case_error import DescribeTestCaseErrorBody, describe_test_case_error_mapper
+from .describe_traffic_distribution_group_error import (
+    DescribeTrafficDistributionGroupErrorBody,
+    describe_traffic_distribution_group_error_mapper,
+)
+from .describe_user_error import DescribeUserErrorBody, describe_user_error_mapper
+from .describe_user_hierarchy_group_error import (
+    DescribeUserHierarchyGroupErrorBody,
+    describe_user_hierarchy_group_error_mapper,
+)
+from .describe_user_hierarchy_structure_error import (
+    DescribeUserHierarchyStructureErrorBody,
+    describe_user_hierarchy_structure_error_mapper,
+)
+from .describe_view2_error import DescribeView2ErrorBody, describe_view2_error_mapper
+from .describe_view_error import DescribeViewErrorBody, describe_view_error_mapper
+from .describe_vocabulary_error import DescribeVocabularyErrorBody, describe_vocabulary_error_mapper
+from .describe_watchlist_error import DescribeWatchlistErrorBody, describe_watchlist_error_mapper
+from .describe_workspace_error import DescribeWorkspaceErrorBody, describe_workspace_error_mapper
+from .detect_profile_object_type_error import DetectProfileObjectTypeErrorBody, detect_profile_object_type_error_mapper
+from .disassociate_analytics_data_set_error import (
+    DisassociateAnalyticsDataSetErrorBody,
+    disassociate_analytics_data_set_error_mapper,
+)
+from .disassociate_approved_origin_error import (
+    DisassociateApprovedOriginErrorBody,
+    disassociate_approved_origin_error_mapper,
+)
+from .disassociate_bot_error import DisassociateBotErrorBody, disassociate_bot_error_mapper
+from .disassociate_email_address_alias_error import (
+    DisassociateEmailAddressAliasErrorBody,
+    disassociate_email_address_alias_error_mapper,
+)
+from .disassociate_flow_error import DisassociateFlowErrorBody, disassociate_flow_error_mapper
+from .disassociate_fraudster_error import DisassociateFraudsterErrorBody, disassociate_fraudster_error_mapper
+from .disassociate_hours_of_operations_error import (
+    DisassociateHoursOfOperationsErrorBody,
+    disassociate_hours_of_operations_error_mapper,
+)
+from .disassociate_instance_storage_config_error import (
+    DisassociateInstanceStorageConfigErrorBody,
+    disassociate_instance_storage_config_error_mapper,
+)
+from .disassociate_lambda_function_error import (
+    DisassociateLambdaFunctionErrorBody,
+    disassociate_lambda_function_error_mapper,
+)
+from .disassociate_lex_bot_error import DisassociateLexBotErrorBody, disassociate_lex_bot_error_mapper
+from .disassociate_phone_number_contact_flow_error import (
+    DisassociatePhoneNumberContactFlowErrorBody,
+    disassociate_phone_number_contact_flow_error_mapper,
+)
+from .disassociate_queue_email_addresses_error import (
+    DisassociateQueueEmailAddressesErrorBody,
+    disassociate_queue_email_addresses_error_mapper,
+)
+from .disassociate_queue_quick_connects_error import (
+    DisassociateQueueQuickConnectsErrorBody,
+    disassociate_queue_quick_connects_error_mapper,
+)
+from .disassociate_routing_profile_queues_error import (
+    DisassociateRoutingProfileQueuesErrorBody,
+    disassociate_routing_profile_queues_error_mapper,
+)
+from .disassociate_security_key_error import DisassociateSecurityKeyErrorBody, disassociate_security_key_error_mapper
+from .disassociate_security_profiles_error import (
+    DisassociateSecurityProfilesErrorBody,
+    disassociate_security_profiles_error_mapper,
+)
+from .disassociate_stream_for_segments_error import (
+    DisassociateStreamForSegmentsErrorBody,
+    disassociate_stream_for_segments_error_mapper,
+)
+from .disassociate_traffic_distribution_group_user_error import (
+    DisassociateTrafficDistributionGroupUserErrorBody,
+    disassociate_traffic_distribution_group_user_error_mapper,
+)
+from .disassociate_user_proficiencies_error import (
+    DisassociateUserProficienciesErrorBody,
+    disassociate_user_proficiencies_error_mapper,
+)
+from .disassociate_workspace_error import DisassociateWorkspaceErrorBody, disassociate_workspace_error_mapper
+from .disconnect_participant_error import DisconnectParticipantErrorBody, disconnect_participant_error_mapper
+from .dismiss_user_contact_error import DismissUserContactErrorBody, dismiss_user_contact_error_mapper
+from .evaluate_data_table_values_error import EvaluateDataTableValuesErrorBody, evaluate_data_table_values_error_mapper
+from .evaluate_session_error import EvaluateSessionErrorBody, evaluate_session_error_mapper
+from .get_application_error import GetApplicationErrorBody, get_application_error_mapper
+from .get_attached_file_error import GetAttachedFileErrorBody, get_attached_file_error_mapper
+from .get_attachment_error import GetAttachmentErrorBody, get_attachment_error_mapper
+from .get_authentication_url_error import GetAuthenticationUrlErrorBody, get_authentication_url_error_mapper
+from .get_auto_merging_preview_error import GetAutoMergingPreviewErrorBody, get_auto_merging_preview_error_mapper
+from .get_calculated_attribute_definition_error import (
+    GetCalculatedAttributeDefinitionErrorBody,
+    get_calculated_attribute_definition_error_mapper,
+)
+from .get_calculated_attribute_for_profile_error import (
+    GetCalculatedAttributeForProfileErrorBody,
+    get_calculated_attribute_for_profile_error_mapper,
+)
+from .get_campaign_state1_error import GetCampaignState1ErrorBody, get_campaign_state1_error_mapper
+from .get_campaign_state_batch1_error import GetCampaignStateBatch1ErrorBody, get_campaign_state_batch1_error_mapper
+from .get_campaign_state_batch_error import GetCampaignStateBatchErrorBody, get_campaign_state_batch_error_mapper
+from .get_campaign_state_error import GetCampaignStateErrorBody, get_campaign_state_error_mapper
+from .get_case_audit_events_error import GetCaseAuditEventsErrorBody, get_case_audit_events_error_mapper
+from .get_case_error import GetCaseErrorBody, get_case_error_mapper
+from .get_case_event_configuration_error import (
+    GetCaseEventConfigurationErrorBody,
+    get_case_event_configuration_error_mapper,
+)
+from .get_connect_instance_config1_error import (
+    GetConnectInstanceConfig1ErrorBody,
+    get_connect_instance_config1_error_mapper,
+)
+from .get_connect_instance_config_error import (
+    GetConnectInstanceConfigErrorBody,
+    get_connect_instance_config_error_mapper,
+)
+from .get_contact_attributes_error import GetContactAttributesErrorBody, get_contact_attributes_error_mapper
+from .get_contact_metrics_error import GetContactMetricsErrorBody, get_contact_metrics_error_mapper
+from .get_cross_region_routing_error import GetCrossRegionRoutingErrorBody, get_cross_region_routing_error_mapper
+from .get_current_metric_data_error import GetCurrentMetricDataErrorBody, get_current_metric_data_error_mapper
+from .get_current_user_data_error import GetCurrentUserDataErrorBody, get_current_user_data_error_mapper
+from .get_data_integration_error import GetDataIntegrationErrorBody, get_data_integration_error_mapper
+from .get_domain_amazon_connect_service_domain_api_error import (
+    GetDomainAmazonConnectServiceDomainApiErrorBody,
+    get_domain_amazon_connect_service_domain_api_error_mapper,
+)
+from .get_domain_error import GetDomainErrorBody, get_domain_error_mapper
+from .get_domain_layout_error import GetDomainLayoutErrorBody, get_domain_layout_error_mapper
+from .get_domain_object_type_error import GetDomainObjectTypeErrorBody, get_domain_object_type_error_mapper
+from .get_effective_hours_of_operations_error import (
+    GetEffectiveHoursOfOperationsErrorBody,
+    get_effective_hours_of_operations_error_mapper,
+)
+from .get_evaluation_form_validation_error import (
+    GetEvaluationFormValidationErrorBody,
+    get_evaluation_form_validation_error_mapper,
+)
+from .get_event_integration_error import GetEventIntegrationErrorBody, get_event_integration_error_mapper
+from .get_event_stream_error import GetEventStreamErrorBody, get_event_stream_error_mapper
+from .get_event_trigger_error import GetEventTriggerErrorBody, get_event_trigger_error_mapper
+from .get_federation_token2_error import GetFederationToken2ErrorBody, get_federation_token2_error_mapper
+from .get_federation_token_error import GetFederationTokenErrorBody, get_federation_token_error_mapper
+from .get_flow_association_error import GetFlowAssociationErrorBody, get_flow_association_error_mapper
+from .get_identity_resolution_job_error import (
+    GetIdentityResolutionJobErrorBody,
+    get_identity_resolution_job_error_mapper,
+)
+from .get_instance_communication_limits_error import (
+    GetInstanceCommunicationLimitsErrorBody,
+    get_instance_communication_limits_error_mapper,
+)
+from .get_instance_onboarding_job_status1_error import (
+    GetInstanceOnboardingJobStatus1ErrorBody,
+    get_instance_onboarding_job_status1_error_mapper,
+)
+from .get_instance_onboarding_job_status_error import (
+    GetInstanceOnboardingJobStatusErrorBody,
+    get_instance_onboarding_job_status_error_mapper,
+)
+from .get_integration_error import GetIntegrationErrorBody, get_integration_error_mapper
+from .get_layout_error import GetLayoutErrorBody, get_layout_error_mapper
+from .get_matches_error import GetMatchesErrorBody, get_matches_error_mapper
+from .get_merge_cases_status_error import GetMergeCasesStatusErrorBody, get_merge_cases_status_error_mapper
+from .get_metric_data_error import GetMetricDataErrorBody, get_metric_data_error_mapper
+from .get_metric_data_v2_error import GetMetricDataV2ErrorBody, get_metric_data_v2_error_mapper
+from .get_object_type_attribute_statistics_error import (
+    GetObjectTypeAttributeStatisticsErrorBody,
+    get_object_type_attribute_statistics_error_mapper,
+)
+from .get_profile_history_record_error import GetProfileHistoryRecordErrorBody, get_profile_history_record_error_mapper
+from .get_profile_object_type_error import GetProfileObjectTypeErrorBody, get_profile_object_type_error_mapper
+from .get_profile_object_type_template_error import (
+    GetProfileObjectTypeTemplateErrorBody,
+    get_profile_object_type_template_error_mapper,
+)
+from .get_profile_recommendations_error import (
+    GetProfileRecommendationsErrorBody,
+    get_profile_recommendations_error_mapper,
+)
+from .get_prompt_file_error import GetPromptFileErrorBody, get_prompt_file_error_mapper
+from .get_recommender_error import GetRecommenderErrorBody, get_recommender_error_mapper
+from .get_recommender_filter_error import GetRecommenderFilterErrorBody, get_recommender_filter_error_mapper
+from .get_recommender_schema_error import GetRecommenderSchemaErrorBody, get_recommender_schema_error_mapper
+from .get_segment_definition_error import GetSegmentDefinitionErrorBody, get_segment_definition_error_mapper
+from .get_segment_estimate_error import GetSegmentEstimateErrorBody, get_segment_estimate_error_mapper
+from .get_segment_membership_error import GetSegmentMembershipErrorBody, get_segment_membership_error_mapper
+from .get_segment_snapshot_error import GetSegmentSnapshotErrorBody, get_segment_snapshot_error_mapper
+from .get_segment_subscription_error import GetSegmentSubscriptionErrorBody, get_segment_subscription_error_mapper
+from .get_similar_profiles_error import GetSimilarProfilesErrorBody, get_similar_profiles_error_mapper
+from .get_stream_for_segments_error import GetStreamForSegmentsErrorBody, get_stream_for_segments_error_mapper
+from .get_task_template_error import GetTaskTemplateErrorBody, get_task_template_error_mapper
+from .get_template_error import GetTemplateErrorBody, get_template_error_mapper
+from .get_test_case_execution_summary_error import (
+    GetTestCaseExecutionSummaryErrorBody,
+    get_test_case_execution_summary_error_mapper,
+)
+from .get_traffic_distribution_error import GetTrafficDistributionErrorBody, get_traffic_distribution_error_mapper
+from .get_transcript_error import GetTranscriptErrorBody, get_transcript_error_mapper
+from .get_upload_job_error import GetUploadJobErrorBody, get_upload_job_error_mapper
+from .get_upload_job_path_error import GetUploadJobPathErrorBody, get_upload_job_path_error_mapper
+from .get_workflow_error import GetWorkflowErrorBody, get_workflow_error_mapper
+from .get_workflow_steps_error import GetWorkflowStepsErrorBody, get_workflow_steps_error_mapper
+from .import_phone_number_error import ImportPhoneNumberErrorBody, import_phone_number_error_mapper
+from .import_workspace_media_error import ImportWorkspaceMediaErrorBody, import_workspace_media_error_mapper
+from .list_account_integrations_error import ListAccountIntegrationsErrorBody, list_account_integrations_error_mapper
+from .list_agent_statuses2_error import ListAgentStatuses2ErrorBody, list_agent_statuses2_error_mapper
+from .list_agent_statuses_error import ListAgentStatusesErrorBody, list_agent_statuses_error_mapper
+from .list_analytics_data_associations_error import (
+    ListAnalyticsDataAssociationsErrorBody,
+    list_analytics_data_associations_error_mapper,
+)
+from .list_analytics_data_lake_data_sets_error import (
+    ListAnalyticsDataLakeDataSetsErrorBody,
+    list_analytics_data_lake_data_sets_error_mapper,
+)
+from .list_application_associations_error import (
+    ListApplicationAssociationsErrorBody,
+    list_application_associations_error_mapper,
+)
+from .list_applications_error import ListApplicationsErrorBody, list_applications_error_mapper
+from .list_approved_origins_error import ListApprovedOriginsErrorBody, list_approved_origins_error_mapper
+from .list_associated_contacts_error import ListAssociatedContactsErrorBody, list_associated_contacts_error_mapper
+from .list_attached_files_configurations_error import (
+    ListAttachedFilesConfigurationsErrorBody,
+    list_attached_files_configurations_error_mapper,
+)
+from .list_authentication_profiles_error import (
+    ListAuthenticationProfilesErrorBody,
+    list_authentication_profiles_error_mapper,
+)
+from .list_bots_error import ListBotsErrorBody, list_bots_error_mapper
+from .list_calculated_attribute_definitions_error import (
+    ListCalculatedAttributeDefinitionsErrorBody,
+    list_calculated_attribute_definitions_error_mapper,
+)
+from .list_calculated_attributes_for_profile_error import (
+    ListCalculatedAttributesForProfileErrorBody,
+    list_calculated_attributes_for_profile_error_mapper,
+)
+from .list_campaigns1_error import ListCampaigns1ErrorBody, list_campaigns1_error_mapper
+from .list_campaigns_error import ListCampaignsErrorBody, list_campaigns_error_mapper
+from .list_case_rules_error import ListCaseRulesErrorBody, list_case_rules_error_mapper
+from .list_cases_for_contact_error import ListCasesForContactErrorBody, list_cases_for_contact_error_mapper
+from .list_child_hours_of_operations_error import (
+    ListChildHoursOfOperationsErrorBody,
+    list_child_hours_of_operations_error_mapper,
+)
+from .list_connect_instance_integrations_error import (
+    ListConnectInstanceIntegrationsErrorBody,
+    list_connect_instance_integrations_error_mapper,
+)
+from .list_contact_evaluations_error import ListContactEvaluationsErrorBody, list_contact_evaluations_error_mapper
+from .list_contact_flow_aliases_error import ListContactFlowAliasesErrorBody, list_contact_flow_aliases_error_mapper
+from .list_contact_flow_module_aliases_error import (
+    ListContactFlowModuleAliasesErrorBody,
+    list_contact_flow_module_aliases_error_mapper,
+)
+from .list_contact_flow_module_versions_error import (
+    ListContactFlowModuleVersionsErrorBody,
+    list_contact_flow_module_versions_error_mapper,
+)
+from .list_contact_flow_modules_error import ListContactFlowModulesErrorBody, list_contact_flow_modules_error_mapper
+from .list_contact_flow_versions_error import ListContactFlowVersionsErrorBody, list_contact_flow_versions_error_mapper
+from .list_contact_flows_error import ListContactFlowsErrorBody, list_contact_flows_error_mapper
+from .list_contact_references_error import ListContactReferencesErrorBody, list_contact_references_error_mapper
+from .list_data_integration_associations_error import (
+    ListDataIntegrationAssociationsErrorBody,
+    list_data_integration_associations_error_mapper,
+)
+from .list_data_integrations_error import ListDataIntegrationsErrorBody, list_data_integrations_error_mapper
+from .list_data_table_attributes_error import ListDataTableAttributesErrorBody, list_data_table_attributes_error_mapper
+from .list_data_table_primary_values_error import (
+    ListDataTablePrimaryValuesErrorBody,
+    list_data_table_primary_values_error_mapper,
+)
+from .list_data_table_values_error import ListDataTableValuesErrorBody, list_data_table_values_error_mapper
+from .list_data_tables_error import ListDataTablesErrorBody, list_data_tables_error_mapper
+from .list_default_vocabularies_error import ListDefaultVocabulariesErrorBody, list_default_vocabularies_error_mapper
+from .list_domain_layouts_error import ListDomainLayoutsErrorBody, list_domain_layouts_error_mapper
+from .list_domain_object_types_error import ListDomainObjectTypesErrorBody, list_domain_object_types_error_mapper
+from .list_domains2_error import ListDomains2ErrorBody, list_domains2_error_mapper
+from .list_domains_amazon_connect_service_domain_api_error import (
+    ListDomainsAmazonConnectServiceDomainApiErrorBody,
+    list_domains_amazon_connect_service_domain_api_error_mapper,
+)
+from .list_domains_amazon_connect_service_domains_api_error import (
+    ListDomainsAmazonConnectServiceDomainsApiErrorBody,
+    list_domains_amazon_connect_service_domains_api_error_mapper,
+)
+from .list_domains_error import ListDomainsErrorBody, list_domains_error_mapper
+from .list_entity_security_profiles_error import (
+    ListEntitySecurityProfilesErrorBody,
+    list_entity_security_profiles_error_mapper,
+)
+from .list_evaluation_form_ai_versions_error import (
+    ListEvaluationFormAiVersionsErrorBody,
+    list_evaluation_form_ai_versions_error_mapper,
+)
+from .list_evaluation_form_versions_error import (
+    ListEvaluationFormVersionsErrorBody,
+    list_evaluation_form_versions_error_mapper,
+)
+from .list_evaluation_forms_error import ListEvaluationFormsErrorBody, list_evaluation_forms_error_mapper
+from .list_event_integration_associations_error import (
+    ListEventIntegrationAssociationsErrorBody,
+    list_event_integration_associations_error_mapper,
+)
+from .list_event_integrations_error import ListEventIntegrationsErrorBody, list_event_integrations_error_mapper
+from .list_event_streams_error import ListEventStreamsErrorBody, list_event_streams_error_mapper
+from .list_event_triggers_error import ListEventTriggersErrorBody, list_event_triggers_error_mapper
+from .list_extraction_definitions_error import (
+    ListExtractionDefinitionsErrorBody,
+    list_extraction_definitions_error_mapper,
+)
+from .list_field_options_error import ListFieldOptionsErrorBody, list_field_options_error_mapper
+from .list_fields_error import ListFieldsErrorBody, list_fields_error_mapper
+from .list_flow_associations_error import ListFlowAssociationsErrorBody, list_flow_associations_error_mapper
+from .list_fraudster_registration_jobs_error import (
+    ListFraudsterRegistrationJobsErrorBody,
+    list_fraudster_registration_jobs_error_mapper,
+)
+from .list_fraudsters_error import ListFraudstersErrorBody, list_fraudsters_error_mapper
+from .list_hours_of_operation_overrides_error import (
+    ListHoursOfOperationOverridesErrorBody,
+    list_hours_of_operation_overrides_error_mapper,
+)
+from .list_hours_of_operations_error import ListHoursOfOperationsErrorBody, list_hours_of_operations_error_mapper
+from .list_identity_resolution_jobs_error import (
+    ListIdentityResolutionJobsErrorBody,
+    list_identity_resolution_jobs_error_mapper,
+)
+from .list_instance_attributes_error import ListInstanceAttributesErrorBody, list_instance_attributes_error_mapper
+from .list_instance_storage_configs2_error import (
+    ListInstanceStorageConfigs2ErrorBody,
+    list_instance_storage_configs2_error_mapper,
+)
+from .list_instance_storage_configs_error import (
+    ListInstanceStorageConfigsErrorBody,
+    list_instance_storage_configs_error_mapper,
+)
+from .list_instances_error import ListInstancesErrorBody, list_instances_error_mapper
+from .list_integration_associations_error import (
+    ListIntegrationAssociationsErrorBody,
+    list_integration_associations_error_mapper,
+)
+from .list_integrations_error import ListIntegrationsErrorBody, list_integrations_error_mapper
+from .list_lambda_functions_error import ListLambdaFunctionsErrorBody, list_lambda_functions_error_mapper
+from .list_layouts_error import ListLayoutsErrorBody, list_layouts_error_mapper
+from .list_lex_bots_error import ListLexBotsErrorBody, list_lex_bots_error_mapper
+from .list_metrics_error import ListMetricsErrorBody, list_metrics_error_mapper
+from .list_notifications_error import ListNotificationsErrorBody, list_notifications_error_mapper
+from .list_object_type_attribute_values_error import (
+    ListObjectTypeAttributeValuesErrorBody,
+    list_object_type_attribute_values_error_mapper,
+)
+from .list_object_type_attributes_error import (
+    ListObjectTypeAttributesErrorBody,
+    list_object_type_attributes_error_mapper,
+)
+from .list_phone_numbers_error import ListPhoneNumbersErrorBody, list_phone_numbers_error_mapper
+from .list_phone_numbers_v2_error import ListPhoneNumbersV2ErrorBody, list_phone_numbers_v2_error_mapper
+from .list_predefined_attributes_error import ListPredefinedAttributesErrorBody, list_predefined_attributes_error_mapper
+from .list_profile_attribute_values_error import (
+    ListProfileAttributeValuesErrorBody,
+    list_profile_attribute_values_error_mapper,
+)
+from .list_profile_history_records_error import (
+    ListProfileHistoryRecordsErrorBody,
+    list_profile_history_records_error_mapper,
+)
+from .list_profile_object_type_templates_error import (
+    ListProfileObjectTypeTemplatesErrorBody,
+    list_profile_object_type_templates_error_mapper,
+)
+from .list_profile_object_types_error import ListProfileObjectTypesErrorBody, list_profile_object_types_error_mapper
+from .list_profile_objects_error import ListProfileObjectsErrorBody, list_profile_objects_error_mapper
+from .list_prompts_error import ListPromptsErrorBody, list_prompts_error_mapper
+from .list_queue_email_addresses_error import ListQueueEmailAddressesErrorBody, list_queue_email_addresses_error_mapper
+from .list_queue_quick_connects_error import ListQueueQuickConnectsErrorBody, list_queue_quick_connects_error_mapper
+from .list_queues2_error import ListQueues2ErrorBody, list_queues2_error_mapper
+from .list_queues_error import ListQueuesErrorBody, list_queues_error_mapper
+from .list_quick_connects_error import ListQuickConnectsErrorBody, list_quick_connects_error_mapper
+from .list_realtime_contact_analysis_segments_error import (
+    ListRealtimeContactAnalysisSegmentsErrorBody,
+    list_realtime_contact_analysis_segments_error_mapper,
+)
+from .list_realtime_contact_analysis_segments_v2_error import (
+    ListRealtimeContactAnalysisSegmentsV2ErrorBody,
+    list_realtime_contact_analysis_segments_v2_error_mapper,
+)
+from .list_recommender_filters_error import ListRecommenderFiltersErrorBody, list_recommender_filters_error_mapper
+from .list_recommender_recipes_error import ListRecommenderRecipesErrorBody, list_recommender_recipes_error_mapper
+from .list_recommender_schemas_error import ListRecommenderSchemasErrorBody, list_recommender_schemas_error_mapper
+from .list_recommenders_error import ListRecommendersErrorBody, list_recommenders_error_mapper
+from .list_replication_findings_error import ListReplicationFindingsErrorBody, list_replication_findings_error_mapper
+from .list_routing_profile_manual_assignment_queues_error import (
+    ListRoutingProfileManualAssignmentQueuesErrorBody,
+    list_routing_profile_manual_assignment_queues_error_mapper,
+)
+from .list_routing_profile_queues_error import (
+    ListRoutingProfileQueuesErrorBody,
+    list_routing_profile_queues_error_mapper,
+)
+from .list_routing_profiles2_error import ListRoutingProfiles2ErrorBody, list_routing_profiles2_error_mapper
+from .list_routing_profiles_error import ListRoutingProfilesErrorBody, list_routing_profiles_error_mapper
+from .list_rule_based_matches_error import ListRuleBasedMatchesErrorBody, list_rule_based_matches_error_mapper
+from .list_rules_error import ListRulesErrorBody, list_rules_error_mapper
+from .list_security_keys_error import ListSecurityKeysErrorBody, list_security_keys_error_mapper
+from .list_security_profile_ai_agents_error import (
+    ListSecurityProfileAiAgentsErrorBody,
+    list_security_profile_ai_agents_error_mapper,
+)
+from .list_security_profile_applications_error import (
+    ListSecurityProfileApplicationsErrorBody,
+    list_security_profile_applications_error_mapper,
+)
+from .list_security_profile_flow_modules_error import (
+    ListSecurityProfileFlowModulesErrorBody,
+    list_security_profile_flow_modules_error_mapper,
+)
+from .list_security_profile_permissions_error import (
+    ListSecurityProfilePermissionsErrorBody,
+    list_security_profile_permissions_error_mapper,
+)
+from .list_security_profiles2_error import ListSecurityProfiles2ErrorBody, list_security_profiles2_error_mapper
+from .list_security_profiles_error import ListSecurityProfilesErrorBody, list_security_profiles_error_mapper
+from .list_segment_definitions_error import ListSegmentDefinitionsErrorBody, list_segment_definitions_error_mapper
+from .list_segment_subscription_events_error import (
+    ListSegmentSubscriptionEventsErrorBody,
+    list_segment_subscription_events_error_mapper,
+)
+from .list_speaker_enrollment_jobs_error import (
+    ListSpeakerEnrollmentJobsErrorBody,
+    list_speaker_enrollment_jobs_error_mapper,
+)
+from .list_speakers_error import ListSpeakersErrorBody, list_speakers_error_mapper
+from .list_tags_for_resource1_error import ListTagsForResource1ErrorBody, list_tags_for_resource1_error_mapper
+from .list_tags_for_resource_amazon_connect_service_tags_api_error import (
+    ListTagsForResourceAmazonConnectServiceTagsApiErrorBody,
+    list_tags_for_resource_amazon_connect_service_tags_api_error_mapper,
+)
+from .list_tags_for_resource_amazon_connect_service_tags_api_post_error import (
+    ListTagsForResourceAmazonConnectServiceTagsApiPostErrorBody,
+    list_tags_for_resource_amazon_connect_service_tags_api_post_error_mapper,
+)
+from .list_tags_for_resource_error import ListTagsForResourceErrorBody, list_tags_for_resource_error_mapper
+from .list_task_templates_error import ListTaskTemplatesErrorBody, list_task_templates_error_mapper
+from .list_templates_error import ListTemplatesErrorBody, list_templates_error_mapper
+from .list_test_case_execution_records_error import (
+    ListTestCaseExecutionRecordsErrorBody,
+    list_test_case_execution_records_error_mapper,
+)
+from .list_test_case_executions_error import ListTestCaseExecutionsErrorBody, list_test_case_executions_error_mapper
+from .list_test_cases_error import ListTestCasesErrorBody, list_test_cases_error_mapper
+from .list_traffic_distribution_group_users_error import (
+    ListTrafficDistributionGroupUsersErrorBody,
+    list_traffic_distribution_group_users_error_mapper,
+)
+from .list_traffic_distribution_groups2_error import (
+    ListTrafficDistributionGroups2ErrorBody,
+    list_traffic_distribution_groups2_error_mapper,
+)
+from .list_traffic_distribution_groups_error import (
+    ListTrafficDistributionGroupsErrorBody,
+    list_traffic_distribution_groups_error_mapper,
+)
+from .list_upload_jobs_error import ListUploadJobsErrorBody, list_upload_jobs_error_mapper
+from .list_use_cases_error import ListUseCasesErrorBody, list_use_cases_error_mapper
+from .list_user_hierarchy_groups_error import ListUserHierarchyGroupsErrorBody, list_user_hierarchy_groups_error_mapper
+from .list_user_notifications_error import ListUserNotificationsErrorBody, list_user_notifications_error_mapper
+from .list_user_proficiencies_error import ListUserProficienciesErrorBody, list_user_proficiencies_error_mapper
+from .list_users2_error import ListUsers2ErrorBody, list_users2_error_mapper
+from .list_users_error import ListUsersErrorBody, list_users_error_mapper
+from .list_view_versions_error import ListViewVersionsErrorBody, list_view_versions_error_mapper
+from .list_views_error import ListViewsErrorBody, list_views_error_mapper
+from .list_watchlists_error import ListWatchlistsErrorBody, list_watchlists_error_mapper
+from .list_workflows_error import ListWorkflowsErrorBody, list_workflows_error_mapper
+from .list_workspace_media_error import ListWorkspaceMediaErrorBody, list_workspace_media_error_mapper
+from .list_workspace_pages_error import ListWorkspacePagesErrorBody, list_workspace_pages_error_mapper
+from .list_workspaces_error import ListWorkspacesErrorBody, list_workspaces_error_mapper
+from .merge_profiles_error import MergeProfilesErrorBody, merge_profiles_error_mapper
+from .monitor_contact_error import MonitorContactErrorBody, monitor_contact_error_mapper
+from .opt_out_speaker_error import OptOutSpeakerErrorBody, opt_out_speaker_error_mapper
+from .pause_campaign1_error import PauseCampaign1ErrorBody, pause_campaign1_error_mapper
+from .pause_campaign_error import PauseCampaignErrorBody, pause_campaign_error_mapper
+from .pause_contact_error import PauseContactErrorBody, pause_contact_error_mapper
+from .put_case_event_configuration_error import (
+    PutCaseEventConfigurationErrorBody,
+    put_case_event_configuration_error_mapper,
+)
+from .put_connect_instance_integration_error import (
+    PutConnectInstanceIntegrationErrorBody,
+    put_connect_instance_integration_error_mapper,
+)
+from .put_dial_request_batch_error import PutDialRequestBatchErrorBody, put_dial_request_batch_error_mapper
+from .put_domain_object_type_error import PutDomainObjectTypeErrorBody, put_domain_object_type_error_mapper
+from .put_instance_communication_limits_error import (
+    PutInstanceCommunicationLimitsErrorBody,
+    put_instance_communication_limits_error_mapper,
+)
+from .put_integration_error import PutIntegrationErrorBody, put_integration_error_mapper
+from .put_outbound_request_batch_error import PutOutboundRequestBatchErrorBody, put_outbound_request_batch_error_mapper
+from .put_profile_object_error import PutProfileObjectErrorBody, put_profile_object_error_mapper
+from .put_profile_object_type_error import PutProfileObjectTypeErrorBody, put_profile_object_type_error_mapper
+from .put_profile_outbound_request_batch_error import (
+    PutProfileOutboundRequestBatchErrorBody,
+    put_profile_outbound_request_batch_error_mapper,
+)
+from .put_segment_subscription_error import PutSegmentSubscriptionErrorBody, put_segment_subscription_error_mapper
+from .put_user_status_error import PutUserStatusErrorBody, put_user_status_error_mapper
+from .release_phone_number_error import ReleasePhoneNumberErrorBody, release_phone_number_error_mapper
+from .replicate_instance_error import ReplicateInstanceErrorBody, replicate_instance_error_mapper
+from .resume_campaign1_error import ResumeCampaign1ErrorBody, resume_campaign1_error_mapper
+from .resume_campaign_error import ResumeCampaignErrorBody, resume_campaign_error_mapper
+from .resume_contact_error import ResumeContactErrorBody, resume_contact_error_mapper
+from .resume_contact_recording_error import ResumeContactRecordingErrorBody, resume_contact_recording_error_mapper
+from .search_agent_statuses_error import SearchAgentStatusesErrorBody, search_agent_statuses_error_mapper
+from .search_all_related_items_error import SearchAllRelatedItemsErrorBody, search_all_related_items_error_mapper
+from .search_available_phone_numbers_error import (
+    SearchAvailablePhoneNumbersErrorBody,
+    search_available_phone_numbers_error_mapper,
+)
+from .search_cases_error import SearchCasesErrorBody, search_cases_error_mapper
+from .search_contact_evaluations_error import SearchContactEvaluationsErrorBody, search_contact_evaluations_error_mapper
+from .search_contact_flow_modules_error import (
+    SearchContactFlowModulesErrorBody,
+    search_contact_flow_modules_error_mapper,
+)
+from .search_contact_flows_error import SearchContactFlowsErrorBody, search_contact_flows_error_mapper
+from .search_contacts_error import SearchContactsErrorBody, search_contacts_error_mapper
+from .search_data_tables_error import SearchDataTablesErrorBody, search_data_tables_error_mapper
+from .search_email_addresses_error import SearchEmailAddressesErrorBody, search_email_addresses_error_mapper
+from .search_evaluation_forms_error import SearchEvaluationFormsErrorBody, search_evaluation_forms_error_mapper
+from .search_hours_of_operation_overrides_error import (
+    SearchHoursOfOperationOverridesErrorBody,
+    search_hours_of_operation_overrides_error_mapper,
+)
+from .search_hours_of_operations_error import SearchHoursOfOperationsErrorBody, search_hours_of_operations_error_mapper
+from .search_metrics_error import SearchMetricsErrorBody, search_metrics_error_mapper
+from .search_notifications_error import SearchNotificationsErrorBody, search_notifications_error_mapper
+from .search_predefined_attributes_error import (
+    SearchPredefinedAttributesErrorBody,
+    search_predefined_attributes_error_mapper,
+)
+from .search_profiles_error import SearchProfilesErrorBody, search_profiles_error_mapper
+from .search_prompts_error import SearchPromptsErrorBody, search_prompts_error_mapper
+from .search_queues_error import SearchQueuesErrorBody, search_queues_error_mapper
+from .search_quick_connects_error import SearchQuickConnectsErrorBody, search_quick_connects_error_mapper
+from .search_recommendations_error import SearchRecommendationsErrorBody, search_recommendations_error_mapper
+from .search_related_items_error import SearchRelatedItemsErrorBody, search_related_items_error_mapper
+from .search_resource_tags_error import SearchResourceTagsErrorBody, search_resource_tags_error_mapper
+from .search_routing_profiles_error import SearchRoutingProfilesErrorBody, search_routing_profiles_error_mapper
+from .search_rules_error import SearchRulesErrorBody, search_rules_error_mapper
+from .search_security_profiles_error import SearchSecurityProfilesErrorBody, search_security_profiles_error_mapper
+from .search_test_cases_error import SearchTestCasesErrorBody, search_test_cases_error_mapper
+from .search_user_hierarchy_groups_error import (
+    SearchUserHierarchyGroupsErrorBody,
+    search_user_hierarchy_groups_error_mapper,
+)
+from .search_users_error import SearchUsersErrorBody, search_users_error_mapper
+from .search_views_error import SearchViewsErrorBody, search_views_error_mapper
+from .search_vocabularies_error import SearchVocabulariesErrorBody, search_vocabularies_error_mapper
+from .search_workspace_associations_error import (
+    SearchWorkspaceAssociationsErrorBody,
+    search_workspace_associations_error_mapper,
+)
+from .search_workspaces_error import SearchWorkspacesErrorBody, search_workspaces_error_mapper
+from .send_chat_integration_event_error import (
+    SendChatIntegrationEventErrorBody,
+    send_chat_integration_event_error_mapper,
+)
+from .send_event_error import SendEventErrorBody, send_event_error_mapper
+from .send_message_error import SendMessageErrorBody, send_message_error_mapper
+from .send_outbound_email_error import SendOutboundEmailErrorBody, send_outbound_email_error_mapper
+from .send_outbound_web_notification_error import (
+    SendOutboundWebNotificationErrorBody,
+    send_outbound_web_notification_error_mapper,
+)
+from .start_assistant_contact_error import StartAssistantContactErrorBody, start_assistant_contact_error_mapper
+from .start_attached_file_upload_error import StartAttachedFileUploadErrorBody, start_attached_file_upload_error_mapper
+from .start_attachment_upload_error import StartAttachmentUploadErrorBody, start_attachment_upload_error_mapper
+from .start_campaign1_error import StartCampaign1ErrorBody, start_campaign1_error_mapper
+from .start_campaign_error import StartCampaignErrorBody, start_campaign_error_mapper
+from .start_chat_contact_error import StartChatContactErrorBody, start_chat_contact_error_mapper
+from .start_contact_conversational_analytics_job_error import (
+    StartContactConversationalAnalyticsJobErrorBody,
+    start_contact_conversational_analytics_job_error_mapper,
+)
+from .start_contact_evaluation_error import StartContactEvaluationErrorBody, start_contact_evaluation_error_mapper
+from .start_contact_media_processing_error import (
+    StartContactMediaProcessingErrorBody,
+    start_contact_media_processing_error_mapper,
+)
+from .start_contact_recording_error import StartContactRecordingErrorBody, start_contact_recording_error_mapper
+from .start_contact_streaming_error import StartContactStreamingErrorBody, start_contact_streaming_error_mapper
+from .start_email_contact_error import StartEmailContactErrorBody, start_email_contact_error_mapper
+from .start_evaluation_form_validation_error import (
+    StartEvaluationFormValidationErrorBody,
+    start_evaluation_form_validation_error_mapper,
+)
+from .start_fraudster_registration_job_error import (
+    StartFraudsterRegistrationJobErrorBody,
+    start_fraudster_registration_job_error_mapper,
+)
+from .start_instance_onboarding_job1_error import (
+    StartInstanceOnboardingJob1ErrorBody,
+    start_instance_onboarding_job1_error_mapper,
+)
+from .start_instance_onboarding_job_error import (
+    StartInstanceOnboardingJobErrorBody,
+    start_instance_onboarding_job_error_mapper,
+)
+from .start_merge_cases_error import StartMergeCasesErrorBody, start_merge_cases_error_mapper
+from .start_outbound_chat_contact_error import (
+    StartOutboundChatContactErrorBody,
+    start_outbound_chat_contact_error_mapper,
+)
+from .start_outbound_email_contact_error import (
+    StartOutboundEmailContactErrorBody,
+    start_outbound_email_contact_error_mapper,
+)
+from .start_outbound_voice_contact_error import (
+    StartOutboundVoiceContactErrorBody,
+    start_outbound_voice_contact_error_mapper,
+)
+from .start_recommender_error import StartRecommenderErrorBody, start_recommender_error_mapper
+from .start_screen_sharing_error import StartScreenSharingErrorBody, start_screen_sharing_error_mapper
+from .start_speaker_enrollment_job_error import (
+    StartSpeakerEnrollmentJobErrorBody,
+    start_speaker_enrollment_job_error_mapper,
+)
+from .start_task_contact_error import StartTaskContactErrorBody, start_task_contact_error_mapper
+from .start_test_case_execution_error import StartTestCaseExecutionErrorBody, start_test_case_execution_error_mapper
+from .start_upload_job_error import StartUploadJobErrorBody, start_upload_job_error_mapper
+from .start_web_rtc_contact_error import StartWebRtcContactErrorBody, start_web_rtc_contact_error_mapper
+from .stop_campaign1_error import StopCampaign1ErrorBody, stop_campaign1_error_mapper
+from .stop_campaign_error import StopCampaignErrorBody, stop_campaign_error_mapper
+from .stop_contact_error import StopContactErrorBody, stop_contact_error_mapper
+from .stop_contact_media_processing_error import (
+    StopContactMediaProcessingErrorBody,
+    stop_contact_media_processing_error_mapper,
+)
+from .stop_contact_recording_error import StopContactRecordingErrorBody, stop_contact_recording_error_mapper
+from .stop_contact_streaming_error import StopContactStreamingErrorBody, stop_contact_streaming_error_mapper
+from .stop_recommender_error import StopRecommenderErrorBody, stop_recommender_error_mapper
+from .stop_test_case_execution_error import StopTestCaseExecutionErrorBody, stop_test_case_execution_error_mapper
+from .stop_upload_job_error import StopUploadJobErrorBody, stop_upload_job_error_mapper
+from .submit_contact_evaluation_error import SubmitContactEvaluationErrorBody, submit_contact_evaluation_error_mapper
+from .suspend_contact_recording_error import SuspendContactRecordingErrorBody, suspend_contact_recording_error_mapper
+from .tag_contact_error import TagContactErrorBody, tag_contact_error_mapper
+from .tag_resource1_error import TagResource1ErrorBody, tag_resource1_error_mapper
+from .tag_resource_amazon_connect_service_tags_api_error import (
+    TagResourceAmazonConnectServiceTagsApiErrorBody,
+    tag_resource_amazon_connect_service_tags_api_error_mapper,
+)
+from .tag_resource_error import TagResourceErrorBody, tag_resource_error_mapper
+from .transfer_contact_error import TransferContactErrorBody, transfer_contact_error_mapper
+from .untag_contact_error import UntagContactErrorBody, untag_contact_error_mapper
+from .untag_resource1_error import UntagResource1ErrorBody, untag_resource1_error_mapper
+from .untag_resource_amazon_connect_service_tags_api_error import (
+    UntagResourceAmazonConnectServiceTagsApiErrorBody,
+    untag_resource_amazon_connect_service_tags_api_error_mapper,
+)
+from .untag_resource_error import UntagResourceErrorBody, untag_resource_error_mapper
+from .update_agent_status_error import UpdateAgentStatusErrorBody, update_agent_status_error_mapper
+from .update_application_error import UpdateApplicationErrorBody, update_application_error_mapper
+from .update_attached_files_configuration_error import (
+    UpdateAttachedFilesConfigurationErrorBody,
+    update_attached_files_configuration_error_mapper,
+)
+from .update_authentication_profile_error import (
+    UpdateAuthenticationProfileErrorBody,
+    update_authentication_profile_error_mapper,
+)
+from .update_calculated_attribute_definition_error import (
+    UpdateCalculatedAttributeDefinitionErrorBody,
+    update_calculated_attribute_definition_error_mapper,
+)
+from .update_campaign_channel_subtype_config_error import (
+    UpdateCampaignChannelSubtypeConfigErrorBody,
+    update_campaign_channel_subtype_config_error_mapper,
+)
+from .update_campaign_communication_limits_error import (
+    UpdateCampaignCommunicationLimitsErrorBody,
+    update_campaign_communication_limits_error_mapper,
+)
+from .update_campaign_communication_time_error import (
+    UpdateCampaignCommunicationTimeErrorBody,
+    update_campaign_communication_time_error_mapper,
+)
+from .update_campaign_dialer_config_error import (
+    UpdateCampaignDialerConfigErrorBody,
+    update_campaign_dialer_config_error_mapper,
+)
+from .update_campaign_entry_limits_error import (
+    UpdateCampaignEntryLimitsErrorBody,
+    update_campaign_entry_limits_error_mapper,
+)
+from .update_campaign_flow_association_error import (
+    UpdateCampaignFlowAssociationErrorBody,
+    update_campaign_flow_association_error_mapper,
+)
+from .update_campaign_name1_error import UpdateCampaignName1ErrorBody, update_campaign_name1_error_mapper
+from .update_campaign_name_error import UpdateCampaignNameErrorBody, update_campaign_name_error_mapper
+from .update_campaign_outbound_call_config_error import (
+    UpdateCampaignOutboundCallConfigErrorBody,
+    update_campaign_outbound_call_config_error_mapper,
+)
+from .update_campaign_schedule_error import UpdateCampaignScheduleErrorBody, update_campaign_schedule_error_mapper
+from .update_campaign_source_error import UpdateCampaignSourceErrorBody, update_campaign_source_error_mapper
+from .update_case_error import UpdateCaseErrorBody, update_case_error_mapper
+from .update_case_rule_error import UpdateCaseRuleErrorBody, update_case_rule_error_mapper
+from .update_contact_attributes_error import UpdateContactAttributesErrorBody, update_contact_attributes_error_mapper
+from .update_contact_error import UpdateContactErrorBody, update_contact_error_mapper
+from .update_contact_evaluation_error import UpdateContactEvaluationErrorBody, update_contact_evaluation_error_mapper
+from .update_contact_flow_alias_error import UpdateContactFlowAliasErrorBody, update_contact_flow_alias_error_mapper
+from .update_contact_flow_content_error import (
+    UpdateContactFlowContentErrorBody,
+    update_contact_flow_content_error_mapper,
+)
+from .update_contact_flow_metadata_error import (
+    UpdateContactFlowMetadataErrorBody,
+    update_contact_flow_metadata_error_mapper,
+)
+from .update_contact_flow_module_alias_error import (
+    UpdateContactFlowModuleAliasErrorBody,
+    update_contact_flow_module_alias_error_mapper,
+)
+from .update_contact_flow_module_content_error import (
+    UpdateContactFlowModuleContentErrorBody,
+    update_contact_flow_module_content_error_mapper,
+)
+from .update_contact_flow_module_metadata_error import (
+    UpdateContactFlowModuleMetadataErrorBody,
+    update_contact_flow_module_metadata_error_mapper,
+)
+from .update_contact_flow_name_error import UpdateContactFlowNameErrorBody, update_contact_flow_name_error_mapper
+from .update_contact_routing_data_error import (
+    UpdateContactRoutingDataErrorBody,
+    update_contact_routing_data_error_mapper,
+)
+from .update_contact_schedule_error import UpdateContactScheduleErrorBody, update_contact_schedule_error_mapper
+from .update_contact_task_template_error import (
+    UpdateContactTaskTemplateErrorBody,
+    update_contact_task_template_error_mapper,
+)
+from .update_cross_region_routing_error import (
+    UpdateCrossRegionRoutingErrorBody,
+    update_cross_region_routing_error_mapper,
+)
+from .update_data_integration_association_error import (
+    UpdateDataIntegrationAssociationErrorBody,
+    update_data_integration_association_error_mapper,
+)
+from .update_data_integration_error import UpdateDataIntegrationErrorBody, update_data_integration_error_mapper
+from .update_data_table_attribute_error import (
+    UpdateDataTableAttributeErrorBody,
+    update_data_table_attribute_error_mapper,
+)
+from .update_data_table_metadata_error import UpdateDataTableMetadataErrorBody, update_data_table_metadata_error_mapper
+from .update_data_table_primary_values_error import (
+    UpdateDataTablePrimaryValuesErrorBody,
+    update_data_table_primary_values_error_mapper,
+)
+from .update_domain_amazon_connect_service_domain_api_error import (
+    UpdateDomainAmazonConnectServiceDomainApiErrorBody,
+    update_domain_amazon_connect_service_domain_api_error_mapper,
+)
+from .update_domain_error import UpdateDomainErrorBody, update_domain_error_mapper
+from .update_domain_layout_error import UpdateDomainLayoutErrorBody, update_domain_layout_error_mapper
+from .update_email_address_metadata_error import (
+    UpdateEmailAddressMetadataErrorBody,
+    update_email_address_metadata_error_mapper,
+)
+from .update_evaluation_form_error import UpdateEvaluationFormErrorBody, update_evaluation_form_error_mapper
+from .update_event_integration_error import UpdateEventIntegrationErrorBody, update_event_integration_error_mapper
+from .update_event_trigger_error import UpdateEventTriggerErrorBody, update_event_trigger_error_mapper
+from .update_extraction_definition_error import (
+    UpdateExtractionDefinitionErrorBody,
+    update_extraction_definition_error_mapper,
+)
+from .update_field_error import UpdateFieldErrorBody, update_field_error_mapper
+from .update_hours_of_operation_error import UpdateHoursOfOperationErrorBody, update_hours_of_operation_error_mapper
+from .update_hours_of_operation_override_error import (
+    UpdateHoursOfOperationOverrideErrorBody,
+    update_hours_of_operation_override_error_mapper,
+)
+from .update_instance_attribute_error import UpdateInstanceAttributeErrorBody, update_instance_attribute_error_mapper
+from .update_instance_storage_config_error import (
+    UpdateInstanceStorageConfigErrorBody,
+    update_instance_storage_config_error_mapper,
+)
+from .update_layout_error import UpdateLayoutErrorBody, update_layout_error_mapper
+from .update_metric_content_error import UpdateMetricContentErrorBody, update_metric_content_error_mapper
+from .update_metric_metadata_error import UpdateMetricMetadataErrorBody, update_metric_metadata_error_mapper
+from .update_notification_content_error import (
+    UpdateNotificationContentErrorBody,
+    update_notification_content_error_mapper,
+)
+from .update_outbound_email_contact_message_error import (
+    UpdateOutboundEmailContactMessageErrorBody,
+    update_outbound_email_contact_message_error_mapper,
+)
+from .update_participant_authentication_error import (
+    UpdateParticipantAuthenticationErrorBody,
+    update_participant_authentication_error_mapper,
+)
+from .update_participant_role_config_error import (
+    UpdateParticipantRoleConfigErrorBody,
+    update_participant_role_config_error_mapper,
+)
+from .update_phone_number_error import UpdatePhoneNumberErrorBody, update_phone_number_error_mapper
+from .update_phone_number_metadata_error import (
+    UpdatePhoneNumberMetadataErrorBody,
+    update_phone_number_metadata_error_mapper,
+)
+from .update_predefined_attribute_error import (
+    UpdatePredefinedAttributeErrorBody,
+    update_predefined_attribute_error_mapper,
+)
+from .update_profile_error import UpdateProfileErrorBody, update_profile_error_mapper
+from .update_prompt_error import UpdatePromptErrorBody, update_prompt_error_mapper
+from .update_queue_hours_of_operation_error import (
+    UpdateQueueHoursOfOperationErrorBody,
+    update_queue_hours_of_operation_error_mapper,
+)
+from .update_queue_max_contacts_error import UpdateQueueMaxContactsErrorBody, update_queue_max_contacts_error_mapper
+from .update_queue_name_error import UpdateQueueNameErrorBody, update_queue_name_error_mapper
+from .update_queue_outbound_caller_config_error import (
+    UpdateQueueOutboundCallerConfigErrorBody,
+    update_queue_outbound_caller_config_error_mapper,
+)
+from .update_queue_outbound_email_config_error import (
+    UpdateQueueOutboundEmailConfigErrorBody,
+    update_queue_outbound_email_config_error_mapper,
+)
+from .update_queue_status_error import UpdateQueueStatusErrorBody, update_queue_status_error_mapper
+from .update_quick_connect_config_error import (
+    UpdateQuickConnectConfigErrorBody,
+    update_quick_connect_config_error_mapper,
+)
+from .update_quick_connect_name_error import UpdateQuickConnectNameErrorBody, update_quick_connect_name_error_mapper
+from .update_recommender_error import UpdateRecommenderErrorBody, update_recommender_error_mapper
+from .update_related_item_error import UpdateRelatedItemErrorBody, update_related_item_error_mapper
+from .update_routing_profile_agent_availability_timer_error import (
+    UpdateRoutingProfileAgentAvailabilityTimerErrorBody,
+    update_routing_profile_agent_availability_timer_error_mapper,
+)
+from .update_routing_profile_concurrency_error import (
+    UpdateRoutingProfileConcurrencyErrorBody,
+    update_routing_profile_concurrency_error_mapper,
+)
+from .update_routing_profile_default_outbound_queue_error import (
+    UpdateRoutingProfileDefaultOutboundQueueErrorBody,
+    update_routing_profile_default_outbound_queue_error_mapper,
+)
+from .update_routing_profile_name_error import (
+    UpdateRoutingProfileNameErrorBody,
+    update_routing_profile_name_error_mapper,
+)
+from .update_routing_profile_queues_error import (
+    UpdateRoutingProfileQueuesErrorBody,
+    update_routing_profile_queues_error_mapper,
+)
+from .update_rule_error import UpdateRuleErrorBody, update_rule_error_mapper
+from .update_security_profile_error import UpdateSecurityProfileErrorBody, update_security_profile_error_mapper
+from .update_task_template_error import UpdateTaskTemplateErrorBody, update_task_template_error_mapper
+from .update_template_error import UpdateTemplateErrorBody, update_template_error_mapper
+from .update_test_case_error import UpdateTestCaseErrorBody, update_test_case_error_mapper
+from .update_traffic_distribution_error import (
+    UpdateTrafficDistributionErrorBody,
+    update_traffic_distribution_error_mapper,
+)
+from .update_user_config_error import UpdateUserConfigErrorBody, update_user_config_error_mapper
+from .update_user_hierarchy_error import UpdateUserHierarchyErrorBody, update_user_hierarchy_error_mapper
+from .update_user_hierarchy_group_name_error import (
+    UpdateUserHierarchyGroupNameErrorBody,
+    update_user_hierarchy_group_name_error_mapper,
+)
+from .update_user_hierarchy_structure_error import (
+    UpdateUserHierarchyStructureErrorBody,
+    update_user_hierarchy_structure_error_mapper,
+)
+from .update_user_identity_info_error import UpdateUserIdentityInfoErrorBody, update_user_identity_info_error_mapper
+from .update_user_notification_status_error import (
+    UpdateUserNotificationStatusErrorBody,
+    update_user_notification_status_error_mapper,
+)
+from .update_user_phone_config_error import UpdateUserPhoneConfigErrorBody, update_user_phone_config_error_mapper
+from .update_user_proficiencies_error import UpdateUserProficienciesErrorBody, update_user_proficiencies_error_mapper
+from .update_user_routing_profile2_error import (
+    UpdateUserRoutingProfile2ErrorBody,
+    update_user_routing_profile2_error_mapper,
+)
+from .update_user_routing_profile_error import (
+    UpdateUserRoutingProfileErrorBody,
+    update_user_routing_profile_error_mapper,
+)
+from .update_user_security_profiles_error import (
+    UpdateUserSecurityProfilesErrorBody,
+    update_user_security_profiles_error_mapper,
+)
+from .update_view_content_error import UpdateViewContentErrorBody, update_view_content_error_mapper
+from .update_view_metadata_error import UpdateViewMetadataErrorBody, update_view_metadata_error_mapper
+from .update_watchlist_error import UpdateWatchlistErrorBody, update_watchlist_error_mapper
+from .update_workspace_metadata_error import UpdateWorkspaceMetadataErrorBody, update_workspace_metadata_error_mapper
+from .update_workspace_page_error import UpdateWorkspacePageErrorBody, update_workspace_page_error_mapper
+from .update_workspace_theme_error import UpdateWorkspaceThemeErrorBody, update_workspace_theme_error_mapper
+from .update_workspace_visibility_error import (
+    UpdateWorkspaceVisibilityErrorBody,
+    update_workspace_visibility_error_mapper,
+)
+
+__all__ = [
+    "ActivateEvaluationFormErrorBody",
+    "AddProfileKeyErrorBody",
+    "AssociateAnalyticsDataSetErrorBody",
+    "AssociateApprovedOriginErrorBody",
+    "AssociateBotErrorBody",
+    "AssociateContactWithUserErrorBody",
+    "AssociateDefaultVocabularyErrorBody",
+    "AssociateEmailAddressAliasErrorBody",
+    "AssociateFlowErrorBody",
+    "AssociateFraudsterErrorBody",
+    "AssociateHoursOfOperationsErrorBody",
+    "AssociateInstanceStorageConfigErrorBody",
+    "AssociateLambdaFunctionErrorBody",
+    "AssociateLexBotErrorBody",
+    "AssociatePhoneNumberContactFlowErrorBody",
+    "AssociateQueueEmailAddressesErrorBody",
+    "AssociateQueueQuickConnectsErrorBody",
+    "AssociateRoutingProfileQueuesErrorBody",
+    "AssociateSecurityKeyErrorBody",
+    "AssociateSecurityProfilesErrorBody",
+    "AssociateStreamForSegmentsErrorBody",
+    "AssociateTrafficDistributionGroupUserErrorBody",
+    "AssociateUserProficienciesErrorBody",
+    "AssociateWorkspaceErrorBody",
+    "BatchAssociateAnalyticsDataSetErrorBody",
+    "BatchCreateDataTableValueErrorBody",
+    "BatchCreateRelatedItemErrorBody",
+    "BatchDeleteDataTableValueErrorBody",
+    "BatchDescribeDataTableValueErrorBody",
+    "BatchDisassociateAnalyticsDataSetErrorBody",
+    "BatchGetAttachedFileMetadataErrorBody",
+    "BatchGetCalculatedAttributeForProfileErrorBody",
+    "BatchGetCaseRuleErrorBody",
+    "BatchGetFieldErrorBody",
+    "BatchGetFlowAssociationErrorBody",
+    "BatchGetProfileErrorBody",
+    "BatchPutContactErrorBody",
+    "BatchPutFieldOptionsErrorBody",
+    "BatchPutProfileObjectErrorBody",
+    "BatchUpdateCaseErrorBody",
+    "BatchUpdateDataTableValueErrorBody",
+    "CancelParticipantAuthenticationErrorBody",
+    "ClaimPhoneNumberErrorBody",
+    "CompleteAttachedFileUploadErrorBody",
+    "CompleteAttachmentUploadErrorBody",
+    "CreateAgentStatusErrorBody",
+    "CreateApplicationErrorBody",
+    "CreateAttachedFileErrorBody",
+    "CreateAuthCodeErrorBody",
+    "CreateCalculatedAttributeDefinitionErrorBody",
+    "CreateCampaign1ErrorBody",
+    "CreateCampaignErrorBody",
+    "CreateCaseErrorBody",
+    "CreateCaseRuleErrorBody",
+    "CreateContactErrorBody",
+    "CreateContactFlowAliasErrorBody",
+    "CreateContactFlowErrorBody",
+    "CreateContactFlowModuleAliasErrorBody",
+    "CreateContactFlowModuleErrorBody",
+    "CreateContactFlowModuleVersionErrorBody",
+    "CreateContactFlowVersionErrorBody",
+    "CreateDataIntegrationAssociationErrorBody",
+    "CreateDataIntegrationErrorBody",
+    "CreateDataTableAttributeErrorBody",
+    "CreateDataTableErrorBody",
+    "CreateDomainAmazonConnectServiceDomainApiErrorBody",
+    "CreateDomainAmazonConnectServiceDomainApiVariantAthcqdErrorBody",
+    "CreateDomainErrorBody",
+    "CreateDomainLayoutErrorBody",
+    "CreateEmailAddressErrorBody",
+    "CreateEvaluationFormErrorBody",
+    "CreateEventIntegrationErrorBody",
+    "CreateEventStreamErrorBody",
+    "CreateEventTriggerErrorBody",
+    "CreateExtractionDefinitionErrorBody",
+    "CreateFieldErrorBody",
+    "CreateHoursOfOperationErrorBody",
+    "CreateHoursOfOperationOverrideErrorBody",
+    "CreateInstanceErrorBody",
+    "CreateIntegrationAssociationErrorBody",
+    "CreateIntegrationWorkflowErrorBody",
+    "CreateLayoutErrorBody",
+    "CreateMetricErrorBody",
+    "CreateNotificationErrorBody",
+    "CreateParticipantConnectionErrorBody",
+    "CreateParticipantErrorBody",
+    "CreatePersistentContactAssociationErrorBody",
+    "CreatePredefinedAttributeErrorBody",
+    "CreateProfileErrorBody",
+    "CreatePromptErrorBody",
+    "CreatePushNotificationRegistrationErrorBody",
+    "CreateQueueErrorBody",
+    "CreateQuickConnectErrorBody",
+    "CreateRecommenderErrorBody",
+    "CreateRecommenderFilterErrorBody",
+    "CreateRecommenderSchemaErrorBody",
+    "CreateRelatedItemErrorBody",
+    "CreateRoutingProfileErrorBody",
+    "CreateRuleErrorBody",
+    "CreateSecurityProfileErrorBody",
+    "CreateSegmentDefinitionErrorBody",
+    "CreateSegmentEstimateErrorBody",
+    "CreateSegmentSnapshotErrorBody",
+    "CreateTaskTemplateErrorBody",
+    "CreateTemplateErrorBody",
+    "CreateTestCaseErrorBody",
+    "CreateTrafficDistributionGroupErrorBody",
+    "CreateUploadJobErrorBody",
+    "CreateUseCaseErrorBody",
+    "CreateUserErrorBody",
+    "CreateUserHierarchyGroupErrorBody",
+    "CreateViewErrorBody",
+    "CreateViewVersionErrorBody",
+    "CreateVocabularyErrorBody",
+    "CreateWatchlistErrorBody",
+    "CreateWorkspaceErrorBody",
+    "CreateWorkspacePageErrorBody",
+    "DeactivateEvaluationFormErrorBody",
+    "DeleteApplicationErrorBody",
+    "DeleteAttachedFileErrorBody",
+    "DeleteCalculatedAttributeDefinitionErrorBody",
+    "DeleteCampaign1ErrorBody",
+    "DeleteCampaignChannelSubtypeConfigErrorBody",
+    "DeleteCampaignCommunicationLimitsErrorBody",
+    "DeleteCampaignCommunicationTimeErrorBody",
+    "DeleteCampaignEntryLimitsErrorBody",
+    "DeleteCampaignErrorBody",
+    "DeleteCaseErrorBody",
+    "DeleteCaseRuleErrorBody",
+    "DeleteConnectInstanceConfigAmazonConnectServiceConfigApiErrorBody",
+    "DeleteConnectInstanceConfigErrorBody",
+    "DeleteConnectInstanceIntegrationErrorBody",
+    "DeleteContactDataErrorBody",
+    "DeleteContactEvaluationErrorBody",
+    "DeleteContactFlowAliasErrorBody",
+    "DeleteContactFlowErrorBody",
+    "DeleteContactFlowModuleAliasErrorBody",
+    "DeleteContactFlowModuleErrorBody",
+    "DeleteContactFlowModuleVersionErrorBody",
+    "DeleteContactFlowVersionErrorBody",
+    "DeleteDataIntegrationErrorBody",
+    "DeleteDataTableAttributeErrorBody",
+    "DeleteDataTableErrorBody",
+    "DeleteDomainAmazonConnectServiceDomainApiErrorBody",
+    "DeleteDomainAmazonConnectServiceDomainApiPostErrorBody",
+    "DeleteDomainErrorBody",
+    "DeleteDomainLayoutErrorBody",
+    "DeleteDomainObjectTypeErrorBody",
+    "DeleteEmailAddressErrorBody",
+    "DeleteEvaluationFormErrorBody",
+    "DeleteEventIntegrationErrorBody",
+    "DeleteEventStreamErrorBody",
+    "DeleteEventTriggerErrorBody",
+    "DeleteExtractionDefinitionErrorBody",
+    "DeleteFieldErrorBody",
+    "DeleteFraudsterErrorBody",
+    "DeleteHoursOfOperationErrorBody",
+    "DeleteHoursOfOperationOverrideErrorBody",
+    "DeleteInstanceErrorBody",
+    "DeleteInstanceOnboardingJob1ErrorBody",
+    "DeleteInstanceOnboardingJobErrorBody",
+    "DeleteIntegrationAssociationErrorBody",
+    "DeleteIntegrationErrorBody",
+    "DeleteLayoutErrorBody",
+    "DeleteMetricErrorBody",
+    "DeleteNotificationErrorBody",
+    "DeletePredefinedAttributeErrorBody",
+    "DeleteProfileErrorBody",
+    "DeleteProfileKeyErrorBody",
+    "DeleteProfileObjectErrorBody",
+    "DeleteProfileObjectTypeErrorBody",
+    "DeletePromptErrorBody",
+    "DeletePushNotificationRegistrationErrorBody",
+    "DeleteQueueErrorBody",
+    "DeleteQuickConnectErrorBody",
+    "DeleteRecommenderErrorBody",
+    "DeleteRecommenderFilterErrorBody",
+    "DeleteRecommenderSchemaErrorBody",
+    "DeleteRelatedItemErrorBody",
+    "DeleteRoutingProfileErrorBody",
+    "DeleteRuleErrorBody",
+    "DeleteSecurityProfileErrorBody",
+    "DeleteSegmentDefinitionErrorBody",
+    "DeleteSegmentSubscriptionErrorBody",
+    "DeleteSessionErrorBody",
+    "DeleteSpeakerErrorBody",
+    "DeleteTaskTemplateErrorBody",
+    "DeleteTemplateErrorBody",
+    "DeleteTestCaseErrorBody",
+    "DeleteTrafficDistributionGroupErrorBody",
+    "DeleteUseCaseErrorBody",
+    "DeleteUserErrorBody",
+    "DeleteUserHierarchyGroupErrorBody",
+    "DeleteViewErrorBody",
+    "DeleteViewVersionErrorBody",
+    "DeleteVocabularyErrorBody",
+    "DeleteWatchlistErrorBody",
+    "DeleteWorkflowErrorBody",
+    "DeleteWorkspaceErrorBody",
+    "DeleteWorkspaceMediaErrorBody",
+    "DeleteWorkspacePageErrorBody",
+    "DescribeAgentStatusErrorBody",
+    "DescribeAttachedFilesConfigurationErrorBody",
+    "DescribeAuthenticationProfileErrorBody",
+    "DescribeCampaign1ErrorBody",
+    "DescribeCampaignErrorBody",
+    "DescribeContactErrorBody",
+    "DescribeContactEvaluationErrorBody",
+    "DescribeContactFlowAliasErrorBody",
+    "DescribeContactFlowErrorBody",
+    "DescribeContactFlowModuleAliasErrorBody",
+    "DescribeContactFlowModuleErrorBody",
+    "DescribeDataTableAttributeErrorBody",
+    "DescribeDataTableErrorBody",
+    "DescribeDomainErrorBody",
+    "DescribeEmailAddressErrorBody",
+    "DescribeEvaluationFormErrorBody",
+    "DescribeExtractionDefinitionErrorBody",
+    "DescribeFraudsterErrorBody",
+    "DescribeFraudsterRegistrationJobErrorBody",
+    "DescribeHoursOfOperationErrorBody",
+    "DescribeHoursOfOperationOverrideErrorBody",
+    "DescribeInstanceAttributeErrorBody",
+    "DescribeInstanceErrorBody",
+    "DescribeInstanceStorageConfigErrorBody",
+    "DescribeMetricErrorBody",
+    "DescribeNotificationErrorBody",
+    "DescribePhoneNumberErrorBody",
+    "DescribePredefinedAttributeErrorBody",
+    "DescribePromptErrorBody",
+    "DescribeQueueErrorBody",
+    "DescribeQuickConnectErrorBody",
+    "DescribeRoutingProfileErrorBody",
+    "DescribeRuleErrorBody",
+    "DescribeSecurityProfileErrorBody",
+    "DescribeSpeakerEnrollmentJobErrorBody",
+    "DescribeSpeakerErrorBody",
+    "DescribeTestCaseErrorBody",
+    "DescribeTrafficDistributionGroupErrorBody",
+    "DescribeUserErrorBody",
+    "DescribeUserHierarchyGroupErrorBody",
+    "DescribeUserHierarchyStructureErrorBody",
+    "DescribeView2ErrorBody",
+    "DescribeViewErrorBody",
+    "DescribeVocabularyErrorBody",
+    "DescribeWatchlistErrorBody",
+    "DescribeWorkspaceErrorBody",
+    "DetectProfileObjectTypeErrorBody",
+    "DisassociateAnalyticsDataSetErrorBody",
+    "DisassociateApprovedOriginErrorBody",
+    "DisassociateBotErrorBody",
+    "DisassociateEmailAddressAliasErrorBody",
+    "DisassociateFlowErrorBody",
+    "DisassociateFraudsterErrorBody",
+    "DisassociateHoursOfOperationsErrorBody",
+    "DisassociateInstanceStorageConfigErrorBody",
+    "DisassociateLambdaFunctionErrorBody",
+    "DisassociateLexBotErrorBody",
+    "DisassociatePhoneNumberContactFlowErrorBody",
+    "DisassociateQueueEmailAddressesErrorBody",
+    "DisassociateQueueQuickConnectsErrorBody",
+    "DisassociateRoutingProfileQueuesErrorBody",
+    "DisassociateSecurityKeyErrorBody",
+    "DisassociateSecurityProfilesErrorBody",
+    "DisassociateStreamForSegmentsErrorBody",
+    "DisassociateTrafficDistributionGroupUserErrorBody",
+    "DisassociateUserProficienciesErrorBody",
+    "DisassociateWorkspaceErrorBody",
+    "DisconnectParticipantErrorBody",
+    "DismissUserContactErrorBody",
+    "EvaluateDataTableValuesErrorBody",
+    "EvaluateSessionErrorBody",
+    "GetApplicationErrorBody",
+    "GetAttachedFileErrorBody",
+    "GetAttachmentErrorBody",
+    "GetAuthenticationUrlErrorBody",
+    "GetAutoMergingPreviewErrorBody",
+    "GetCalculatedAttributeDefinitionErrorBody",
+    "GetCalculatedAttributeForProfileErrorBody",
+    "GetCampaignState1ErrorBody",
+    "GetCampaignStateBatch1ErrorBody",
+    "GetCampaignStateBatchErrorBody",
+    "GetCampaignStateErrorBody",
+    "GetCaseAuditEventsErrorBody",
+    "GetCaseErrorBody",
+    "GetCaseEventConfigurationErrorBody",
+    "GetConnectInstanceConfig1ErrorBody",
+    "GetConnectInstanceConfigErrorBody",
+    "GetContactAttributesErrorBody",
+    "GetContactMetricsErrorBody",
+    "GetCrossRegionRoutingErrorBody",
+    "GetCurrentMetricDataErrorBody",
+    "GetCurrentUserDataErrorBody",
+    "GetDataIntegrationErrorBody",
+    "GetDomainAmazonConnectServiceDomainApiErrorBody",
+    "GetDomainErrorBody",
+    "GetDomainLayoutErrorBody",
+    "GetDomainObjectTypeErrorBody",
+    "GetEffectiveHoursOfOperationsErrorBody",
+    "GetEvaluationFormValidationErrorBody",
+    "GetEventIntegrationErrorBody",
+    "GetEventStreamErrorBody",
+    "GetEventTriggerErrorBody",
+    "GetFederationToken2ErrorBody",
+    "GetFederationTokenErrorBody",
+    "GetFlowAssociationErrorBody",
+    "GetIdentityResolutionJobErrorBody",
+    "GetInstanceCommunicationLimitsErrorBody",
+    "GetInstanceOnboardingJobStatus1ErrorBody",
+    "GetInstanceOnboardingJobStatusErrorBody",
+    "GetIntegrationErrorBody",
+    "GetLayoutErrorBody",
+    "GetMatchesErrorBody",
+    "GetMergeCasesStatusErrorBody",
+    "GetMetricDataErrorBody",
+    "GetMetricDataV2ErrorBody",
+    "GetObjectTypeAttributeStatisticsErrorBody",
+    "GetProfileHistoryRecordErrorBody",
+    "GetProfileObjectTypeErrorBody",
+    "GetProfileObjectTypeTemplateErrorBody",
+    "GetProfileRecommendationsErrorBody",
+    "GetPromptFileErrorBody",
+    "GetRecommenderErrorBody",
+    "GetRecommenderFilterErrorBody",
+    "GetRecommenderSchemaErrorBody",
+    "GetSegmentDefinitionErrorBody",
+    "GetSegmentEstimateErrorBody",
+    "GetSegmentMembershipErrorBody",
+    "GetSegmentSnapshotErrorBody",
+    "GetSegmentSubscriptionErrorBody",
+    "GetSimilarProfilesErrorBody",
+    "GetStreamForSegmentsErrorBody",
+    "GetTaskTemplateErrorBody",
+    "GetTemplateErrorBody",
+    "GetTestCaseExecutionSummaryErrorBody",
+    "GetTrafficDistributionErrorBody",
+    "GetTranscriptErrorBody",
+    "GetUploadJobErrorBody",
+    "GetUploadJobPathErrorBody",
+    "GetWorkflowErrorBody",
+    "GetWorkflowStepsErrorBody",
+    "ImportPhoneNumberErrorBody",
+    "ImportWorkspaceMediaErrorBody",
+    "ListAccountIntegrationsErrorBody",
+    "ListAgentStatuses2ErrorBody",
+    "ListAgentStatusesErrorBody",
+    "ListAnalyticsDataAssociationsErrorBody",
+    "ListAnalyticsDataLakeDataSetsErrorBody",
+    "ListApplicationAssociationsErrorBody",
+    "ListApplicationsErrorBody",
+    "ListApprovedOriginsErrorBody",
+    "ListAssociatedContactsErrorBody",
+    "ListAttachedFilesConfigurationsErrorBody",
+    "ListAuthenticationProfilesErrorBody",
+    "ListBotsErrorBody",
+    "ListCalculatedAttributeDefinitionsErrorBody",
+    "ListCalculatedAttributesForProfileErrorBody",
+    "ListCampaigns1ErrorBody",
+    "ListCampaignsErrorBody",
+    "ListCaseRulesErrorBody",
+    "ListCasesForContactErrorBody",
+    "ListChildHoursOfOperationsErrorBody",
+    "ListConnectInstanceIntegrationsErrorBody",
+    "ListContactEvaluationsErrorBody",
+    "ListContactFlowAliasesErrorBody",
+    "ListContactFlowModuleAliasesErrorBody",
+    "ListContactFlowModuleVersionsErrorBody",
+    "ListContactFlowModulesErrorBody",
+    "ListContactFlowVersionsErrorBody",
+    "ListContactFlowsErrorBody",
+    "ListContactReferencesErrorBody",
+    "ListDataIntegrationAssociationsErrorBody",
+    "ListDataIntegrationsErrorBody",
+    "ListDataTableAttributesErrorBody",
+    "ListDataTablePrimaryValuesErrorBody",
+    "ListDataTableValuesErrorBody",
+    "ListDataTablesErrorBody",
+    "ListDefaultVocabulariesErrorBody",
+    "ListDomainLayoutsErrorBody",
+    "ListDomainObjectTypesErrorBody",
+    "ListDomains2ErrorBody",
+    "ListDomainsAmazonConnectServiceDomainApiErrorBody",
+    "ListDomainsAmazonConnectServiceDomainsApiErrorBody",
+    "ListDomainsErrorBody",
+    "ListEntitySecurityProfilesErrorBody",
+    "ListEvaluationFormAiVersionsErrorBody",
+    "ListEvaluationFormVersionsErrorBody",
+    "ListEvaluationFormsErrorBody",
+    "ListEventIntegrationAssociationsErrorBody",
+    "ListEventIntegrationsErrorBody",
+    "ListEventStreamsErrorBody",
+    "ListEventTriggersErrorBody",
+    "ListExtractionDefinitionsErrorBody",
+    "ListFieldOptionsErrorBody",
+    "ListFieldsErrorBody",
+    "ListFlowAssociationsErrorBody",
+    "ListFraudsterRegistrationJobsErrorBody",
+    "ListFraudstersErrorBody",
+    "ListHoursOfOperationOverridesErrorBody",
+    "ListHoursOfOperationsErrorBody",
+    "ListIdentityResolutionJobsErrorBody",
+    "ListInstanceAttributesErrorBody",
+    "ListInstanceStorageConfigs2ErrorBody",
+    "ListInstanceStorageConfigsErrorBody",
+    "ListInstancesErrorBody",
+    "ListIntegrationAssociationsErrorBody",
+    "ListIntegrationsErrorBody",
+    "ListLambdaFunctionsErrorBody",
+    "ListLayoutsErrorBody",
+    "ListLexBotsErrorBody",
+    "ListMetricsErrorBody",
+    "ListNotificationsErrorBody",
+    "ListObjectTypeAttributeValuesErrorBody",
+    "ListObjectTypeAttributesErrorBody",
+    "ListPhoneNumbersErrorBody",
+    "ListPhoneNumbersV2ErrorBody",
+    "ListPredefinedAttributesErrorBody",
+    "ListProfileAttributeValuesErrorBody",
+    "ListProfileHistoryRecordsErrorBody",
+    "ListProfileObjectTypeTemplatesErrorBody",
+    "ListProfileObjectTypesErrorBody",
+    "ListProfileObjectsErrorBody",
+    "ListPromptsErrorBody",
+    "ListQueueEmailAddressesErrorBody",
+    "ListQueueQuickConnectsErrorBody",
+    "ListQueues2ErrorBody",
+    "ListQueuesErrorBody",
+    "ListQuickConnectsErrorBody",
+    "ListRealtimeContactAnalysisSegmentsErrorBody",
+    "ListRealtimeContactAnalysisSegmentsV2ErrorBody",
+    "ListRecommenderFiltersErrorBody",
+    "ListRecommenderRecipesErrorBody",
+    "ListRecommenderSchemasErrorBody",
+    "ListRecommendersErrorBody",
+    "ListReplicationFindingsErrorBody",
+    "ListRoutingProfileManualAssignmentQueuesErrorBody",
+    "ListRoutingProfileQueuesErrorBody",
+    "ListRoutingProfiles2ErrorBody",
+    "ListRoutingProfilesErrorBody",
+    "ListRuleBasedMatchesErrorBody",
+    "ListRulesErrorBody",
+    "ListSecurityKeysErrorBody",
+    "ListSecurityProfileAiAgentsErrorBody",
+    "ListSecurityProfileApplicationsErrorBody",
+    "ListSecurityProfileFlowModulesErrorBody",
+    "ListSecurityProfilePermissionsErrorBody",
+    "ListSecurityProfiles2ErrorBody",
+    "ListSecurityProfilesErrorBody",
+    "ListSegmentDefinitionsErrorBody",
+    "ListSegmentSubscriptionEventsErrorBody",
+    "ListSpeakerEnrollmentJobsErrorBody",
+    "ListSpeakersErrorBody",
+    "ListTagsForResource1ErrorBody",
+    "ListTagsForResourceAmazonConnectServiceTagsApiErrorBody",
+    "ListTagsForResourceAmazonConnectServiceTagsApiPostErrorBody",
+    "ListTagsForResourceErrorBody",
+    "ListTaskTemplatesErrorBody",
+    "ListTemplatesErrorBody",
+    "ListTestCaseExecutionRecordsErrorBody",
+    "ListTestCaseExecutionsErrorBody",
+    "ListTestCasesErrorBody",
+    "ListTrafficDistributionGroupUsersErrorBody",
+    "ListTrafficDistributionGroups2ErrorBody",
+    "ListTrafficDistributionGroupsErrorBody",
+    "ListUploadJobsErrorBody",
+    "ListUseCasesErrorBody",
+    "ListUserHierarchyGroupsErrorBody",
+    "ListUserNotificationsErrorBody",
+    "ListUserProficienciesErrorBody",
+    "ListUsers2ErrorBody",
+    "ListUsersErrorBody",
+    "ListViewVersionsErrorBody",
+    "ListViewsErrorBody",
+    "ListWatchlistsErrorBody",
+    "ListWorkflowsErrorBody",
+    "ListWorkspaceMediaErrorBody",
+    "ListWorkspacePagesErrorBody",
+    "ListWorkspacesErrorBody",
+    "MergeProfilesErrorBody",
+    "MonitorContactErrorBody",
+    "OptOutSpeakerErrorBody",
+    "PauseCampaign1ErrorBody",
+    "PauseCampaignErrorBody",
+    "PauseContactErrorBody",
+    "PutCaseEventConfigurationErrorBody",
+    "PutConnectInstanceIntegrationErrorBody",
+    "PutDialRequestBatchErrorBody",
+    "PutDomainObjectTypeErrorBody",
+    "PutInstanceCommunicationLimitsErrorBody",
+    "PutIntegrationErrorBody",
+    "PutOutboundRequestBatchErrorBody",
+    "PutProfileObjectErrorBody",
+    "PutProfileObjectTypeErrorBody",
+    "PutProfileOutboundRequestBatchErrorBody",
+    "PutSegmentSubscriptionErrorBody",
+    "PutUserStatusErrorBody",
+    "ReleasePhoneNumberErrorBody",
+    "ReplicateInstanceErrorBody",
+    "ResumeCampaign1ErrorBody",
+    "ResumeCampaignErrorBody",
+    "ResumeContactErrorBody",
+    "ResumeContactRecordingErrorBody",
+    "SearchAgentStatusesErrorBody",
+    "SearchAllRelatedItemsErrorBody",
+    "SearchAvailablePhoneNumbersErrorBody",
+    "SearchCasesErrorBody",
+    "SearchContactEvaluationsErrorBody",
+    "SearchContactFlowModulesErrorBody",
+    "SearchContactFlowsErrorBody",
+    "SearchContactsErrorBody",
+    "SearchDataTablesErrorBody",
+    "SearchEmailAddressesErrorBody",
+    "SearchEvaluationFormsErrorBody",
+    "SearchHoursOfOperationOverridesErrorBody",
+    "SearchHoursOfOperationsErrorBody",
+    "SearchMetricsErrorBody",
+    "SearchNotificationsErrorBody",
+    "SearchPredefinedAttributesErrorBody",
+    "SearchProfilesErrorBody",
+    "SearchPromptsErrorBody",
+    "SearchQueuesErrorBody",
+    "SearchQuickConnectsErrorBody",
+    "SearchRecommendationsErrorBody",
+    "SearchRelatedItemsErrorBody",
+    "SearchResourceTagsErrorBody",
+    "SearchRoutingProfilesErrorBody",
+    "SearchRulesErrorBody",
+    "SearchSecurityProfilesErrorBody",
+    "SearchTestCasesErrorBody",
+    "SearchUserHierarchyGroupsErrorBody",
+    "SearchUsersErrorBody",
+    "SearchViewsErrorBody",
+    "SearchVocabulariesErrorBody",
+    "SearchWorkspaceAssociationsErrorBody",
+    "SearchWorkspacesErrorBody",
+    "SendChatIntegrationEventErrorBody",
+    "SendEventErrorBody",
+    "SendMessageErrorBody",
+    "SendOutboundEmailErrorBody",
+    "SendOutboundWebNotificationErrorBody",
+    "StartAssistantContactErrorBody",
+    "StartAttachedFileUploadErrorBody",
+    "StartAttachmentUploadErrorBody",
+    "StartCampaign1ErrorBody",
+    "StartCampaignErrorBody",
+    "StartChatContactErrorBody",
+    "StartContactConversationalAnalyticsJobErrorBody",
+    "StartContactEvaluationErrorBody",
+    "StartContactMediaProcessingErrorBody",
+    "StartContactRecordingErrorBody",
+    "StartContactStreamingErrorBody",
+    "StartEmailContactErrorBody",
+    "StartEvaluationFormValidationErrorBody",
+    "StartFraudsterRegistrationJobErrorBody",
+    "StartInstanceOnboardingJob1ErrorBody",
+    "StartInstanceOnboardingJobErrorBody",
+    "StartMergeCasesErrorBody",
+    "StartOutboundChatContactErrorBody",
+    "StartOutboundEmailContactErrorBody",
+    "StartOutboundVoiceContactErrorBody",
+    "StartRecommenderErrorBody",
+    "StartScreenSharingErrorBody",
+    "StartSpeakerEnrollmentJobErrorBody",
+    "StartTaskContactErrorBody",
+    "StartTestCaseExecutionErrorBody",
+    "StartUploadJobErrorBody",
+    "StartWebRtcContactErrorBody",
+    "StopCampaign1ErrorBody",
+    "StopCampaignErrorBody",
+    "StopContactErrorBody",
+    "StopContactMediaProcessingErrorBody",
+    "StopContactRecordingErrorBody",
+    "StopContactStreamingErrorBody",
+    "StopRecommenderErrorBody",
+    "StopTestCaseExecutionErrorBody",
+    "StopUploadJobErrorBody",
+    "SubmitContactEvaluationErrorBody",
+    "SuspendContactRecordingErrorBody",
+    "TagContactErrorBody",
+    "TagResource1ErrorBody",
+    "TagResourceAmazonConnectServiceTagsApiErrorBody",
+    "TagResourceErrorBody",
+    "TransferContactErrorBody",
+    "UntagContactErrorBody",
+    "UntagResource1ErrorBody",
+    "UntagResourceAmazonConnectServiceTagsApiErrorBody",
+    "UntagResourceErrorBody",
+    "UpdateAgentStatusErrorBody",
+    "UpdateApplicationErrorBody",
+    "UpdateAttachedFilesConfigurationErrorBody",
+    "UpdateAuthenticationProfileErrorBody",
+    "UpdateCalculatedAttributeDefinitionErrorBody",
+    "UpdateCampaignChannelSubtypeConfigErrorBody",
+    "UpdateCampaignCommunicationLimitsErrorBody",
+    "UpdateCampaignCommunicationTimeErrorBody",
+    "UpdateCampaignDialerConfigErrorBody",
+    "UpdateCampaignEntryLimitsErrorBody",
+    "UpdateCampaignFlowAssociationErrorBody",
+    "UpdateCampaignName1ErrorBody",
+    "UpdateCampaignNameErrorBody",
+    "UpdateCampaignOutboundCallConfigErrorBody",
+    "UpdateCampaignScheduleErrorBody",
+    "UpdateCampaignSourceErrorBody",
+    "UpdateCaseErrorBody",
+    "UpdateCaseRuleErrorBody",
+    "UpdateContactAttributesErrorBody",
+    "UpdateContactErrorBody",
+    "UpdateContactEvaluationErrorBody",
+    "UpdateContactFlowAliasErrorBody",
+    "UpdateContactFlowContentErrorBody",
+    "UpdateContactFlowMetadataErrorBody",
+    "UpdateContactFlowModuleAliasErrorBody",
+    "UpdateContactFlowModuleContentErrorBody",
+    "UpdateContactFlowModuleMetadataErrorBody",
+    "UpdateContactFlowNameErrorBody",
+    "UpdateContactRoutingDataErrorBody",
+    "UpdateContactScheduleErrorBody",
+    "UpdateContactTaskTemplateErrorBody",
+    "UpdateCrossRegionRoutingErrorBody",
+    "UpdateDataIntegrationAssociationErrorBody",
+    "UpdateDataIntegrationErrorBody",
+    "UpdateDataTableAttributeErrorBody",
+    "UpdateDataTableMetadataErrorBody",
+    "UpdateDataTablePrimaryValuesErrorBody",
+    "UpdateDomainAmazonConnectServiceDomainApiErrorBody",
+    "UpdateDomainErrorBody",
+    "UpdateDomainLayoutErrorBody",
+    "UpdateEmailAddressMetadataErrorBody",
+    "UpdateEvaluationFormErrorBody",
+    "UpdateEventIntegrationErrorBody",
+    "UpdateEventTriggerErrorBody",
+    "UpdateExtractionDefinitionErrorBody",
+    "UpdateFieldErrorBody",
+    "UpdateHoursOfOperationErrorBody",
+    "UpdateHoursOfOperationOverrideErrorBody",
+    "UpdateInstanceAttributeErrorBody",
+    "UpdateInstanceStorageConfigErrorBody",
+    "UpdateLayoutErrorBody",
+    "UpdateMetricContentErrorBody",
+    "UpdateMetricMetadataErrorBody",
+    "UpdateNotificationContentErrorBody",
+    "UpdateOutboundEmailContactMessageErrorBody",
+    "UpdateParticipantAuthenticationErrorBody",
+    "UpdateParticipantRoleConfigErrorBody",
+    "UpdatePhoneNumberErrorBody",
+    "UpdatePhoneNumberMetadataErrorBody",
+    "UpdatePredefinedAttributeErrorBody",
+    "UpdateProfileErrorBody",
+    "UpdatePromptErrorBody",
+    "UpdateQueueHoursOfOperationErrorBody",
+    "UpdateQueueMaxContactsErrorBody",
+    "UpdateQueueNameErrorBody",
+    "UpdateQueueOutboundCallerConfigErrorBody",
+    "UpdateQueueOutboundEmailConfigErrorBody",
+    "UpdateQueueStatusErrorBody",
+    "UpdateQuickConnectConfigErrorBody",
+    "UpdateQuickConnectNameErrorBody",
+    "UpdateRecommenderErrorBody",
+    "UpdateRelatedItemErrorBody",
+    "UpdateRoutingProfileAgentAvailabilityTimerErrorBody",
+    "UpdateRoutingProfileConcurrencyErrorBody",
+    "UpdateRoutingProfileDefaultOutboundQueueErrorBody",
+    "UpdateRoutingProfileNameErrorBody",
+    "UpdateRoutingProfileQueuesErrorBody",
+    "UpdateRuleErrorBody",
+    "UpdateSecurityProfileErrorBody",
+    "UpdateTaskTemplateErrorBody",
+    "UpdateTemplateErrorBody",
+    "UpdateTestCaseErrorBody",
+    "UpdateTrafficDistributionErrorBody",
+    "UpdateUserConfigErrorBody",
+    "UpdateUserHierarchyErrorBody",
+    "UpdateUserHierarchyGroupNameErrorBody",
+    "UpdateUserHierarchyStructureErrorBody",
+    "UpdateUserIdentityInfoErrorBody",
+    "UpdateUserNotificationStatusErrorBody",
+    "UpdateUserPhoneConfigErrorBody",
+    "UpdateUserProficienciesErrorBody",
+    "UpdateUserRoutingProfile2ErrorBody",
+    "UpdateUserRoutingProfileErrorBody",
+    "UpdateUserSecurityProfilesErrorBody",
+    "UpdateViewContentErrorBody",
+    "UpdateViewMetadataErrorBody",
+    "UpdateWatchlistErrorBody",
+    "UpdateWorkspaceMetadataErrorBody",
+    "UpdateWorkspacePageErrorBody",
+    "UpdateWorkspaceThemeErrorBody",
+    "UpdateWorkspaceVisibilityErrorBody",
+    "activate_evaluation_form_error_mapper",
+    "add_profile_key_error_mapper",
+    "associate_analytics_data_set_error_mapper",
+    "associate_approved_origin_error_mapper",
+    "associate_bot_error_mapper",
+    "associate_contact_with_user_error_mapper",
+    "associate_default_vocabulary_error_mapper",
+    "associate_email_address_alias_error_mapper",
+    "associate_flow_error_mapper",
+    "associate_fraudster_error_mapper",
+    "associate_hours_of_operations_error_mapper",
+    "associate_instance_storage_config_error_mapper",
+    "associate_lambda_function_error_mapper",
+    "associate_lex_bot_error_mapper",
+    "associate_phone_number_contact_flow_error_mapper",
+    "associate_queue_email_addresses_error_mapper",
+    "associate_queue_quick_connects_error_mapper",
+    "associate_routing_profile_queues_error_mapper",
+    "associate_security_key_error_mapper",
+    "associate_security_profiles_error_mapper",
+    "associate_stream_for_segments_error_mapper",
+    "associate_traffic_distribution_group_user_error_mapper",
+    "associate_user_proficiencies_error_mapper",
+    "associate_workspace_error_mapper",
+    "batch_associate_analytics_data_set_error_mapper",
+    "batch_create_data_table_value_error_mapper",
+    "batch_create_related_item_error_mapper",
+    "batch_delete_data_table_value_error_mapper",
+    "batch_describe_data_table_value_error_mapper",
+    "batch_disassociate_analytics_data_set_error_mapper",
+    "batch_get_attached_file_metadata_error_mapper",
+    "batch_get_calculated_attribute_for_profile_error_mapper",
+    "batch_get_case_rule_error_mapper",
+    "batch_get_field_error_mapper",
+    "batch_get_flow_association_error_mapper",
+    "batch_get_profile_error_mapper",
+    "batch_put_contact_error_mapper",
+    "batch_put_field_options_error_mapper",
+    "batch_put_profile_object_error_mapper",
+    "batch_update_case_error_mapper",
+    "batch_update_data_table_value_error_mapper",
+    "cancel_participant_authentication_error_mapper",
+    "claim_phone_number_error_mapper",
+    "complete_attached_file_upload_error_mapper",
+    "complete_attachment_upload_error_mapper",
+    "create_agent_status_error_mapper",
+    "create_application_error_mapper",
+    "create_attached_file_error_mapper",
+    "create_auth_code_error_mapper",
+    "create_calculated_attribute_definition_error_mapper",
+    "create_campaign1_error_mapper",
+    "create_campaign_error_mapper",
+    "create_case_error_mapper",
+    "create_case_rule_error_mapper",
+    "create_contact_error_mapper",
+    "create_contact_flow_alias_error_mapper",
+    "create_contact_flow_error_mapper",
+    "create_contact_flow_module_alias_error_mapper",
+    "create_contact_flow_module_error_mapper",
+    "create_contact_flow_module_version_error_mapper",
+    "create_contact_flow_version_error_mapper",
+    "create_data_integration_association_error_mapper",
+    "create_data_integration_error_mapper",
+    "create_data_table_attribute_error_mapper",
+    "create_data_table_error_mapper",
+    "create_domain_amazon_connect_service_domain_api_error_mapper",
+    "create_domain_amazon_connect_service_domain_api_variant_athcqd_error_mapper",
+    "create_domain_error_mapper",
+    "create_domain_layout_error_mapper",
+    "create_email_address_error_mapper",
+    "create_evaluation_form_error_mapper",
+    "create_event_integration_error_mapper",
+    "create_event_stream_error_mapper",
+    "create_event_trigger_error_mapper",
+    "create_extraction_definition_error_mapper",
+    "create_field_error_mapper",
+    "create_hours_of_operation_error_mapper",
+    "create_hours_of_operation_override_error_mapper",
+    "create_instance_error_mapper",
+    "create_integration_association_error_mapper",
+    "create_integration_workflow_error_mapper",
+    "create_layout_error_mapper",
+    "create_metric_error_mapper",
+    "create_notification_error_mapper",
+    "create_participant_connection_error_mapper",
+    "create_participant_error_mapper",
+    "create_persistent_contact_association_error_mapper",
+    "create_predefined_attribute_error_mapper",
+    "create_profile_error_mapper",
+    "create_prompt_error_mapper",
+    "create_push_notification_registration_error_mapper",
+    "create_queue_error_mapper",
+    "create_quick_connect_error_mapper",
+    "create_recommender_error_mapper",
+    "create_recommender_filter_error_mapper",
+    "create_recommender_schema_error_mapper",
+    "create_related_item_error_mapper",
+    "create_routing_profile_error_mapper",
+    "create_rule_error_mapper",
+    "create_security_profile_error_mapper",
+    "create_segment_definition_error_mapper",
+    "create_segment_estimate_error_mapper",
+    "create_segment_snapshot_error_mapper",
+    "create_task_template_error_mapper",
+    "create_template_error_mapper",
+    "create_test_case_error_mapper",
+    "create_traffic_distribution_group_error_mapper",
+    "create_upload_job_error_mapper",
+    "create_use_case_error_mapper",
+    "create_user_error_mapper",
+    "create_user_hierarchy_group_error_mapper",
+    "create_view_error_mapper",
+    "create_view_version_error_mapper",
+    "create_vocabulary_error_mapper",
+    "create_watchlist_error_mapper",
+    "create_workspace_error_mapper",
+    "create_workspace_page_error_mapper",
+    "deactivate_evaluation_form_error_mapper",
+    "delete_application_error_mapper",
+    "delete_attached_file_error_mapper",
+    "delete_calculated_attribute_definition_error_mapper",
+    "delete_campaign1_error_mapper",
+    "delete_campaign_channel_subtype_config_error_mapper",
+    "delete_campaign_communication_limits_error_mapper",
+    "delete_campaign_communication_time_error_mapper",
+    "delete_campaign_entry_limits_error_mapper",
+    "delete_campaign_error_mapper",
+    "delete_case_error_mapper",
+    "delete_case_rule_error_mapper",
+    "delete_connect_instance_config_amazon_connect_service_config_api_error_mapper",
+    "delete_connect_instance_config_error_mapper",
+    "delete_connect_instance_integration_error_mapper",
+    "delete_contact_data_error_mapper",
+    "delete_contact_evaluation_error_mapper",
+    "delete_contact_flow_alias_error_mapper",
+    "delete_contact_flow_error_mapper",
+    "delete_contact_flow_module_alias_error_mapper",
+    "delete_contact_flow_module_error_mapper",
+    "delete_contact_flow_module_version_error_mapper",
+    "delete_contact_flow_version_error_mapper",
+    "delete_data_integration_error_mapper",
+    "delete_data_table_attribute_error_mapper",
+    "delete_data_table_error_mapper",
+    "delete_domain_amazon_connect_service_domain_api_error_mapper",
+    "delete_domain_amazon_connect_service_domain_api_post_error_mapper",
+    "delete_domain_error_mapper",
+    "delete_domain_layout_error_mapper",
+    "delete_domain_object_type_error_mapper",
+    "delete_email_address_error_mapper",
+    "delete_evaluation_form_error_mapper",
+    "delete_event_integration_error_mapper",
+    "delete_event_stream_error_mapper",
+    "delete_event_trigger_error_mapper",
+    "delete_extraction_definition_error_mapper",
+    "delete_field_error_mapper",
+    "delete_fraudster_error_mapper",
+    "delete_hours_of_operation_error_mapper",
+    "delete_hours_of_operation_override_error_mapper",
+    "delete_instance_error_mapper",
+    "delete_instance_onboarding_job1_error_mapper",
+    "delete_instance_onboarding_job_error_mapper",
+    "delete_integration_association_error_mapper",
+    "delete_integration_error_mapper",
+    "delete_layout_error_mapper",
+    "delete_metric_error_mapper",
+    "delete_notification_error_mapper",
+    "delete_predefined_attribute_error_mapper",
+    "delete_profile_error_mapper",
+    "delete_profile_key_error_mapper",
+    "delete_profile_object_error_mapper",
+    "delete_profile_object_type_error_mapper",
+    "delete_prompt_error_mapper",
+    "delete_push_notification_registration_error_mapper",
+    "delete_queue_error_mapper",
+    "delete_quick_connect_error_mapper",
+    "delete_recommender_error_mapper",
+    "delete_recommender_filter_error_mapper",
+    "delete_recommender_schema_error_mapper",
+    "delete_related_item_error_mapper",
+    "delete_routing_profile_error_mapper",
+    "delete_rule_error_mapper",
+    "delete_security_profile_error_mapper",
+    "delete_segment_definition_error_mapper",
+    "delete_segment_subscription_error_mapper",
+    "delete_session_error_mapper",
+    "delete_speaker_error_mapper",
+    "delete_task_template_error_mapper",
+    "delete_template_error_mapper",
+    "delete_test_case_error_mapper",
+    "delete_traffic_distribution_group_error_mapper",
+    "delete_use_case_error_mapper",
+    "delete_user_error_mapper",
+    "delete_user_hierarchy_group_error_mapper",
+    "delete_view_error_mapper",
+    "delete_view_version_error_mapper",
+    "delete_vocabulary_error_mapper",
+    "delete_watchlist_error_mapper",
+    "delete_workflow_error_mapper",
+    "delete_workspace_error_mapper",
+    "delete_workspace_media_error_mapper",
+    "delete_workspace_page_error_mapper",
+    "describe_agent_status_error_mapper",
+    "describe_attached_files_configuration_error_mapper",
+    "describe_authentication_profile_error_mapper",
+    "describe_campaign1_error_mapper",
+    "describe_campaign_error_mapper",
+    "describe_contact_error_mapper",
+    "describe_contact_evaluation_error_mapper",
+    "describe_contact_flow_alias_error_mapper",
+    "describe_contact_flow_error_mapper",
+    "describe_contact_flow_module_alias_error_mapper",
+    "describe_contact_flow_module_error_mapper",
+    "describe_data_table_attribute_error_mapper",
+    "describe_data_table_error_mapper",
+    "describe_domain_error_mapper",
+    "describe_email_address_error_mapper",
+    "describe_evaluation_form_error_mapper",
+    "describe_extraction_definition_error_mapper",
+    "describe_fraudster_error_mapper",
+    "describe_fraudster_registration_job_error_mapper",
+    "describe_hours_of_operation_error_mapper",
+    "describe_hours_of_operation_override_error_mapper",
+    "describe_instance_attribute_error_mapper",
+    "describe_instance_error_mapper",
+    "describe_instance_storage_config_error_mapper",
+    "describe_metric_error_mapper",
+    "describe_notification_error_mapper",
+    "describe_phone_number_error_mapper",
+    "describe_predefined_attribute_error_mapper",
+    "describe_prompt_error_mapper",
+    "describe_queue_error_mapper",
+    "describe_quick_connect_error_mapper",
+    "describe_routing_profile_error_mapper",
+    "describe_rule_error_mapper",
+    "describe_security_profile_error_mapper",
+    "describe_speaker_enrollment_job_error_mapper",
+    "describe_speaker_error_mapper",
+    "describe_test_case_error_mapper",
+    "describe_traffic_distribution_group_error_mapper",
+    "describe_user_error_mapper",
+    "describe_user_hierarchy_group_error_mapper",
+    "describe_user_hierarchy_structure_error_mapper",
+    "describe_view2_error_mapper",
+    "describe_view_error_mapper",
+    "describe_vocabulary_error_mapper",
+    "describe_watchlist_error_mapper",
+    "describe_workspace_error_mapper",
+    "detect_profile_object_type_error_mapper",
+    "disassociate_analytics_data_set_error_mapper",
+    "disassociate_approved_origin_error_mapper",
+    "disassociate_bot_error_mapper",
+    "disassociate_email_address_alias_error_mapper",
+    "disassociate_flow_error_mapper",
+    "disassociate_fraudster_error_mapper",
+    "disassociate_hours_of_operations_error_mapper",
+    "disassociate_instance_storage_config_error_mapper",
+    "disassociate_lambda_function_error_mapper",
+    "disassociate_lex_bot_error_mapper",
+    "disassociate_phone_number_contact_flow_error_mapper",
+    "disassociate_queue_email_addresses_error_mapper",
+    "disassociate_queue_quick_connects_error_mapper",
+    "disassociate_routing_profile_queues_error_mapper",
+    "disassociate_security_key_error_mapper",
+    "disassociate_security_profiles_error_mapper",
+    "disassociate_stream_for_segments_error_mapper",
+    "disassociate_traffic_distribution_group_user_error_mapper",
+    "disassociate_user_proficiencies_error_mapper",
+    "disassociate_workspace_error_mapper",
+    "disconnect_participant_error_mapper",
+    "dismiss_user_contact_error_mapper",
+    "evaluate_data_table_values_error_mapper",
+    "evaluate_session_error_mapper",
+    "get_application_error_mapper",
+    "get_attached_file_error_mapper",
+    "get_attachment_error_mapper",
+    "get_authentication_url_error_mapper",
+    "get_auto_merging_preview_error_mapper",
+    "get_calculated_attribute_definition_error_mapper",
+    "get_calculated_attribute_for_profile_error_mapper",
+    "get_campaign_state1_error_mapper",
+    "get_campaign_state_batch1_error_mapper",
+    "get_campaign_state_batch_error_mapper",
+    "get_campaign_state_error_mapper",
+    "get_case_audit_events_error_mapper",
+    "get_case_error_mapper",
+    "get_case_event_configuration_error_mapper",
+    "get_connect_instance_config1_error_mapper",
+    "get_connect_instance_config_error_mapper",
+    "get_contact_attributes_error_mapper",
+    "get_contact_metrics_error_mapper",
+    "get_cross_region_routing_error_mapper",
+    "get_current_metric_data_error_mapper",
+    "get_current_user_data_error_mapper",
+    "get_data_integration_error_mapper",
+    "get_domain_amazon_connect_service_domain_api_error_mapper",
+    "get_domain_error_mapper",
+    "get_domain_layout_error_mapper",
+    "get_domain_object_type_error_mapper",
+    "get_effective_hours_of_operations_error_mapper",
+    "get_evaluation_form_validation_error_mapper",
+    "get_event_integration_error_mapper",
+    "get_event_stream_error_mapper",
+    "get_event_trigger_error_mapper",
+    "get_federation_token2_error_mapper",
+    "get_federation_token_error_mapper",
+    "get_flow_association_error_mapper",
+    "get_identity_resolution_job_error_mapper",
+    "get_instance_communication_limits_error_mapper",
+    "get_instance_onboarding_job_status1_error_mapper",
+    "get_instance_onboarding_job_status_error_mapper",
+    "get_integration_error_mapper",
+    "get_layout_error_mapper",
+    "get_matches_error_mapper",
+    "get_merge_cases_status_error_mapper",
+    "get_metric_data_error_mapper",
+    "get_metric_data_v2_error_mapper",
+    "get_object_type_attribute_statistics_error_mapper",
+    "get_profile_history_record_error_mapper",
+    "get_profile_object_type_error_mapper",
+    "get_profile_object_type_template_error_mapper",
+    "get_profile_recommendations_error_mapper",
+    "get_prompt_file_error_mapper",
+    "get_recommender_error_mapper",
+    "get_recommender_filter_error_mapper",
+    "get_recommender_schema_error_mapper",
+    "get_segment_definition_error_mapper",
+    "get_segment_estimate_error_mapper",
+    "get_segment_membership_error_mapper",
+    "get_segment_snapshot_error_mapper",
+    "get_segment_subscription_error_mapper",
+    "get_similar_profiles_error_mapper",
+    "get_stream_for_segments_error_mapper",
+    "get_task_template_error_mapper",
+    "get_template_error_mapper",
+    "get_test_case_execution_summary_error_mapper",
+    "get_traffic_distribution_error_mapper",
+    "get_transcript_error_mapper",
+    "get_upload_job_error_mapper",
+    "get_upload_job_path_error_mapper",
+    "get_workflow_error_mapper",
+    "get_workflow_steps_error_mapper",
+    "import_phone_number_error_mapper",
+    "import_workspace_media_error_mapper",
+    "list_account_integrations_error_mapper",
+    "list_agent_statuses2_error_mapper",
+    "list_agent_statuses_error_mapper",
+    "list_analytics_data_associations_error_mapper",
+    "list_analytics_data_lake_data_sets_error_mapper",
+    "list_application_associations_error_mapper",
+    "list_applications_error_mapper",
+    "list_approved_origins_error_mapper",
+    "list_associated_contacts_error_mapper",
+    "list_attached_files_configurations_error_mapper",
+    "list_authentication_profiles_error_mapper",
+    "list_bots_error_mapper",
+    "list_calculated_attribute_definitions_error_mapper",
+    "list_calculated_attributes_for_profile_error_mapper",
+    "list_campaigns1_error_mapper",
+    "list_campaigns_error_mapper",
+    "list_case_rules_error_mapper",
+    "list_cases_for_contact_error_mapper",
+    "list_child_hours_of_operations_error_mapper",
+    "list_connect_instance_integrations_error_mapper",
+    "list_contact_evaluations_error_mapper",
+    "list_contact_flow_aliases_error_mapper",
+    "list_contact_flow_module_aliases_error_mapper",
+    "list_contact_flow_module_versions_error_mapper",
+    "list_contact_flow_modules_error_mapper",
+    "list_contact_flow_versions_error_mapper",
+    "list_contact_flows_error_mapper",
+    "list_contact_references_error_mapper",
+    "list_data_integration_associations_error_mapper",
+    "list_data_integrations_error_mapper",
+    "list_data_table_attributes_error_mapper",
+    "list_data_table_primary_values_error_mapper",
+    "list_data_table_values_error_mapper",
+    "list_data_tables_error_mapper",
+    "list_default_vocabularies_error_mapper",
+    "list_domain_layouts_error_mapper",
+    "list_domain_object_types_error_mapper",
+    "list_domains2_error_mapper",
+    "list_domains_amazon_connect_service_domain_api_error_mapper",
+    "list_domains_amazon_connect_service_domains_api_error_mapper",
+    "list_domains_error_mapper",
+    "list_entity_security_profiles_error_mapper",
+    "list_evaluation_form_ai_versions_error_mapper",
+    "list_evaluation_form_versions_error_mapper",
+    "list_evaluation_forms_error_mapper",
+    "list_event_integration_associations_error_mapper",
+    "list_event_integrations_error_mapper",
+    "list_event_streams_error_mapper",
+    "list_event_triggers_error_mapper",
+    "list_extraction_definitions_error_mapper",
+    "list_field_options_error_mapper",
+    "list_fields_error_mapper",
+    "list_flow_associations_error_mapper",
+    "list_fraudster_registration_jobs_error_mapper",
+    "list_fraudsters_error_mapper",
+    "list_hours_of_operation_overrides_error_mapper",
+    "list_hours_of_operations_error_mapper",
+    "list_identity_resolution_jobs_error_mapper",
+    "list_instance_attributes_error_mapper",
+    "list_instance_storage_configs2_error_mapper",
+    "list_instance_storage_configs_error_mapper",
+    "list_instances_error_mapper",
+    "list_integration_associations_error_mapper",
+    "list_integrations_error_mapper",
+    "list_lambda_functions_error_mapper",
+    "list_layouts_error_mapper",
+    "list_lex_bots_error_mapper",
+    "list_metrics_error_mapper",
+    "list_notifications_error_mapper",
+    "list_object_type_attribute_values_error_mapper",
+    "list_object_type_attributes_error_mapper",
+    "list_phone_numbers_error_mapper",
+    "list_phone_numbers_v2_error_mapper",
+    "list_predefined_attributes_error_mapper",
+    "list_profile_attribute_values_error_mapper",
+    "list_profile_history_records_error_mapper",
+    "list_profile_object_type_templates_error_mapper",
+    "list_profile_object_types_error_mapper",
+    "list_profile_objects_error_mapper",
+    "list_prompts_error_mapper",
+    "list_queue_email_addresses_error_mapper",
+    "list_queue_quick_connects_error_mapper",
+    "list_queues2_error_mapper",
+    "list_queues_error_mapper",
+    "list_quick_connects_error_mapper",
+    "list_realtime_contact_analysis_segments_error_mapper",
+    "list_realtime_contact_analysis_segments_v2_error_mapper",
+    "list_recommender_filters_error_mapper",
+    "list_recommender_recipes_error_mapper",
+    "list_recommender_schemas_error_mapper",
+    "list_recommenders_error_mapper",
+    "list_replication_findings_error_mapper",
+    "list_routing_profile_manual_assignment_queues_error_mapper",
+    "list_routing_profile_queues_error_mapper",
+    "list_routing_profiles2_error_mapper",
+    "list_routing_profiles_error_mapper",
+    "list_rule_based_matches_error_mapper",
+    "list_rules_error_mapper",
+    "list_security_keys_error_mapper",
+    "list_security_profile_ai_agents_error_mapper",
+    "list_security_profile_applications_error_mapper",
+    "list_security_profile_flow_modules_error_mapper",
+    "list_security_profile_permissions_error_mapper",
+    "list_security_profiles2_error_mapper",
+    "list_security_profiles_error_mapper",
+    "list_segment_definitions_error_mapper",
+    "list_segment_subscription_events_error_mapper",
+    "list_speaker_enrollment_jobs_error_mapper",
+    "list_speakers_error_mapper",
+    "list_tags_for_resource1_error_mapper",
+    "list_tags_for_resource_amazon_connect_service_tags_api_error_mapper",
+    "list_tags_for_resource_amazon_connect_service_tags_api_post_error_mapper",
+    "list_tags_for_resource_error_mapper",
+    "list_task_templates_error_mapper",
+    "list_templates_error_mapper",
+    "list_test_case_execution_records_error_mapper",
+    "list_test_case_executions_error_mapper",
+    "list_test_cases_error_mapper",
+    "list_traffic_distribution_group_users_error_mapper",
+    "list_traffic_distribution_groups2_error_mapper",
+    "list_traffic_distribution_groups_error_mapper",
+    "list_upload_jobs_error_mapper",
+    "list_use_cases_error_mapper",
+    "list_user_hierarchy_groups_error_mapper",
+    "list_user_notifications_error_mapper",
+    "list_user_proficiencies_error_mapper",
+    "list_users2_error_mapper",
+    "list_users_error_mapper",
+    "list_view_versions_error_mapper",
+    "list_views_error_mapper",
+    "list_watchlists_error_mapper",
+    "list_workflows_error_mapper",
+    "list_workspace_media_error_mapper",
+    "list_workspace_pages_error_mapper",
+    "list_workspaces_error_mapper",
+    "merge_profiles_error_mapper",
+    "monitor_contact_error_mapper",
+    "opt_out_speaker_error_mapper",
+    "pause_campaign1_error_mapper",
+    "pause_campaign_error_mapper",
+    "pause_contact_error_mapper",
+    "put_case_event_configuration_error_mapper",
+    "put_connect_instance_integration_error_mapper",
+    "put_dial_request_batch_error_mapper",
+    "put_domain_object_type_error_mapper",
+    "put_instance_communication_limits_error_mapper",
+    "put_integration_error_mapper",
+    "put_outbound_request_batch_error_mapper",
+    "put_profile_object_error_mapper",
+    "put_profile_object_type_error_mapper",
+    "put_profile_outbound_request_batch_error_mapper",
+    "put_segment_subscription_error_mapper",
+    "put_user_status_error_mapper",
+    "release_phone_number_error_mapper",
+    "replicate_instance_error_mapper",
+    "resume_campaign1_error_mapper",
+    "resume_campaign_error_mapper",
+    "resume_contact_error_mapper",
+    "resume_contact_recording_error_mapper",
+    "search_agent_statuses_error_mapper",
+    "search_all_related_items_error_mapper",
+    "search_available_phone_numbers_error_mapper",
+    "search_cases_error_mapper",
+    "search_contact_evaluations_error_mapper",
+    "search_contact_flow_modules_error_mapper",
+    "search_contact_flows_error_mapper",
+    "search_contacts_error_mapper",
+    "search_data_tables_error_mapper",
+    "search_email_addresses_error_mapper",
+    "search_evaluation_forms_error_mapper",
+    "search_hours_of_operation_overrides_error_mapper",
+    "search_hours_of_operations_error_mapper",
+    "search_metrics_error_mapper",
+    "search_notifications_error_mapper",
+    "search_predefined_attributes_error_mapper",
+    "search_profiles_error_mapper",
+    "search_prompts_error_mapper",
+    "search_queues_error_mapper",
+    "search_quick_connects_error_mapper",
+    "search_recommendations_error_mapper",
+    "search_related_items_error_mapper",
+    "search_resource_tags_error_mapper",
+    "search_routing_profiles_error_mapper",
+    "search_rules_error_mapper",
+    "search_security_profiles_error_mapper",
+    "search_test_cases_error_mapper",
+    "search_user_hierarchy_groups_error_mapper",
+    "search_users_error_mapper",
+    "search_views_error_mapper",
+    "search_vocabularies_error_mapper",
+    "search_workspace_associations_error_mapper",
+    "search_workspaces_error_mapper",
+    "send_chat_integration_event_error_mapper",
+    "send_event_error_mapper",
+    "send_message_error_mapper",
+    "send_outbound_email_error_mapper",
+    "send_outbound_web_notification_error_mapper",
+    "start_assistant_contact_error_mapper",
+    "start_attached_file_upload_error_mapper",
+    "start_attachment_upload_error_mapper",
+    "start_campaign1_error_mapper",
+    "start_campaign_error_mapper",
+    "start_chat_contact_error_mapper",
+    "start_contact_conversational_analytics_job_error_mapper",
+    "start_contact_evaluation_error_mapper",
+    "start_contact_media_processing_error_mapper",
+    "start_contact_recording_error_mapper",
+    "start_contact_streaming_error_mapper",
+    "start_email_contact_error_mapper",
+    "start_evaluation_form_validation_error_mapper",
+    "start_fraudster_registration_job_error_mapper",
+    "start_instance_onboarding_job1_error_mapper",
+    "start_instance_onboarding_job_error_mapper",
+    "start_merge_cases_error_mapper",
+    "start_outbound_chat_contact_error_mapper",
+    "start_outbound_email_contact_error_mapper",
+    "start_outbound_voice_contact_error_mapper",
+    "start_recommender_error_mapper",
+    "start_screen_sharing_error_mapper",
+    "start_speaker_enrollment_job_error_mapper",
+    "start_task_contact_error_mapper",
+    "start_test_case_execution_error_mapper",
+    "start_upload_job_error_mapper",
+    "start_web_rtc_contact_error_mapper",
+    "stop_campaign1_error_mapper",
+    "stop_campaign_error_mapper",
+    "stop_contact_error_mapper",
+    "stop_contact_media_processing_error_mapper",
+    "stop_contact_recording_error_mapper",
+    "stop_contact_streaming_error_mapper",
+    "stop_recommender_error_mapper",
+    "stop_test_case_execution_error_mapper",
+    "stop_upload_job_error_mapper",
+    "submit_contact_evaluation_error_mapper",
+    "suspend_contact_recording_error_mapper",
+    "tag_contact_error_mapper",
+    "tag_resource1_error_mapper",
+    "tag_resource_amazon_connect_service_tags_api_error_mapper",
+    "tag_resource_error_mapper",
+    "transfer_contact_error_mapper",
+    "untag_contact_error_mapper",
+    "untag_resource1_error_mapper",
+    "untag_resource_amazon_connect_service_tags_api_error_mapper",
+    "untag_resource_error_mapper",
+    "update_agent_status_error_mapper",
+    "update_application_error_mapper",
+    "update_attached_files_configuration_error_mapper",
+    "update_authentication_profile_error_mapper",
+    "update_calculated_attribute_definition_error_mapper",
+    "update_campaign_channel_subtype_config_error_mapper",
+    "update_campaign_communication_limits_error_mapper",
+    "update_campaign_communication_time_error_mapper",
+    "update_campaign_dialer_config_error_mapper",
+    "update_campaign_entry_limits_error_mapper",
+    "update_campaign_flow_association_error_mapper",
+    "update_campaign_name1_error_mapper",
+    "update_campaign_name_error_mapper",
+    "update_campaign_outbound_call_config_error_mapper",
+    "update_campaign_schedule_error_mapper",
+    "update_campaign_source_error_mapper",
+    "update_case_error_mapper",
+    "update_case_rule_error_mapper",
+    "update_contact_attributes_error_mapper",
+    "update_contact_error_mapper",
+    "update_contact_evaluation_error_mapper",
+    "update_contact_flow_alias_error_mapper",
+    "update_contact_flow_content_error_mapper",
+    "update_contact_flow_metadata_error_mapper",
+    "update_contact_flow_module_alias_error_mapper",
+    "update_contact_flow_module_content_error_mapper",
+    "update_contact_flow_module_metadata_error_mapper",
+    "update_contact_flow_name_error_mapper",
+    "update_contact_routing_data_error_mapper",
+    "update_contact_schedule_error_mapper",
+    "update_contact_task_template_error_mapper",
+    "update_cross_region_routing_error_mapper",
+    "update_data_integration_association_error_mapper",
+    "update_data_integration_error_mapper",
+    "update_data_table_attribute_error_mapper",
+    "update_data_table_metadata_error_mapper",
+    "update_data_table_primary_values_error_mapper",
+    "update_domain_amazon_connect_service_domain_api_error_mapper",
+    "update_domain_error_mapper",
+    "update_domain_layout_error_mapper",
+    "update_email_address_metadata_error_mapper",
+    "update_evaluation_form_error_mapper",
+    "update_event_integration_error_mapper",
+    "update_event_trigger_error_mapper",
+    "update_extraction_definition_error_mapper",
+    "update_field_error_mapper",
+    "update_hours_of_operation_error_mapper",
+    "update_hours_of_operation_override_error_mapper",
+    "update_instance_attribute_error_mapper",
+    "update_instance_storage_config_error_mapper",
+    "update_layout_error_mapper",
+    "update_metric_content_error_mapper",
+    "update_metric_metadata_error_mapper",
+    "update_notification_content_error_mapper",
+    "update_outbound_email_contact_message_error_mapper",
+    "update_participant_authentication_error_mapper",
+    "update_participant_role_config_error_mapper",
+    "update_phone_number_error_mapper",
+    "update_phone_number_metadata_error_mapper",
+    "update_predefined_attribute_error_mapper",
+    "update_profile_error_mapper",
+    "update_prompt_error_mapper",
+    "update_queue_hours_of_operation_error_mapper",
+    "update_queue_max_contacts_error_mapper",
+    "update_queue_name_error_mapper",
+    "update_queue_outbound_caller_config_error_mapper",
+    "update_queue_outbound_email_config_error_mapper",
+    "update_queue_status_error_mapper",
+    "update_quick_connect_config_error_mapper",
+    "update_quick_connect_name_error_mapper",
+    "update_recommender_error_mapper",
+    "update_related_item_error_mapper",
+    "update_routing_profile_agent_availability_timer_error_mapper",
+    "update_routing_profile_concurrency_error_mapper",
+    "update_routing_profile_default_outbound_queue_error_mapper",
+    "update_routing_profile_name_error_mapper",
+    "update_routing_profile_queues_error_mapper",
+    "update_rule_error_mapper",
+    "update_security_profile_error_mapper",
+    "update_task_template_error_mapper",
+    "update_template_error_mapper",
+    "update_test_case_error_mapper",
+    "update_traffic_distribution_error_mapper",
+    "update_user_config_error_mapper",
+    "update_user_hierarchy_error_mapper",
+    "update_user_hierarchy_group_name_error_mapper",
+    "update_user_hierarchy_structure_error_mapper",
+    "update_user_identity_info_error_mapper",
+    "update_user_notification_status_error_mapper",
+    "update_user_phone_config_error_mapper",
+    "update_user_proficiencies_error_mapper",
+    "update_user_routing_profile2_error_mapper",
+    "update_user_routing_profile_error_mapper",
+    "update_user_security_profiles_error_mapper",
+    "update_view_content_error_mapper",
+    "update_view_metadata_error_mapper",
+    "update_watchlist_error_mapper",
+    "update_workspace_metadata_error_mapper",
+    "update_workspace_page_error_mapper",
+    "update_workspace_theme_error_mapper",
+    "update_workspace_visibility_error_mapper",
+]

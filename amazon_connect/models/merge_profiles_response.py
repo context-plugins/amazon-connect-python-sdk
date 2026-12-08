@@ -1,0 +1,15 @@
+from __future__ import annotations
+
+from pydantic import Field
+from typing_extensions import NotRequired, TypedDict
+
+from ..core import UNSET, Optional, SdkBaseModel
+
+
+class MergeProfilesResponse(SdkBaseModel):
+    message: Optional[str] = Field(default=UNSET, alias="Message")
+    """A message that indicates the merge request is complete."""
+
+
+class MergeProfilesResponseDict(TypedDict):
+    message: NotRequired[str]

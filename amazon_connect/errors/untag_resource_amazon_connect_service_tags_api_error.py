@@ -1,0 +1,43 @@
+from __future__ import annotations
+
+from dataclasses import dataclass
+from typing import Final, TypeAlias
+
+from ..core import ErrorMapper, RawError, decode_json
+from ..models.cases_access_denied_exception import CasesAccessDeniedException
+from ..models.cases_resource_not_found_exception import CasesResourceNotFoundException
+from ..models.cases_throttling_exception import CasesThrottlingException
+from ..models.internal_server_exception import InternalServerException
+from ..models.validation_exception import ValidationException
+
+UntagResourceAmazonConnectServiceTagsApiErrorBody: TypeAlias = (
+    ValidationException
+    | CasesAccessDeniedException
+    | CasesResourceNotFoundException
+    | CasesThrottlingException
+    | InternalServerException
+    | RawError
+)
+
+
+@dataclass(frozen=True, slots=True)
+class _UntagResourceAmazonConnectServiceTagsApiError:
+    def map(self, status_code: int, content: bytes) -> UntagResourceAmazonConnectServiceTagsApiErrorBody:
+        match status_code:
+            case 400:
+                return decode_json[ValidationException](content)
+            case 403:
+                return decode_json[CasesAccessDeniedException](content)
+            case 404:
+                return decode_json[CasesResourceNotFoundException](content)
+            case 429:
+                return decode_json[CasesThrottlingException](content)
+            case 500:
+                return decode_json[InternalServerException](content)
+            case _:
+                return RawError(status_code, content)
+
+
+untag_resource_amazon_connect_service_tags_api_error_mapper: Final[
+    ErrorMapper[UntagResourceAmazonConnectServiceTagsApiErrorBody]
+] = _UntagResourceAmazonConnectServiceTagsApiError()

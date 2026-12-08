@@ -1,0 +1,28 @@
+from enum import Enum
+from typing import Annotated, TypeAlias
+
+from ...core import open_enum_validator
+
+
+class AttributeType(str, Enum):
+    """The type of attribute."""
+
+    INBOUND_CALLS = "INBOUND_CALLS"
+    OUTBOUND_CALLS = "OUTBOUND_CALLS"
+    CONTACTFLOW_LOGS = "CONTACTFLOW_LOGS"
+    CONTACT_LENS = "CONTACT_LENS"
+    AUTO_RESOLVE_BEST_VOICES = "AUTO_RESOLVE_BEST_VOICES"
+    USE_CUSTOM_TTS_VOICES = "USE_CUSTOM_TTS_VOICES"
+    EARLY_MEDIA = "EARLY_MEDIA"
+    MULTI_PARTY_CONFERENCE = "MULTI_PARTY_CONFERENCE"
+    AUTO_MUTE_AGENT_ON_HOLD = "AUTO_MUTE_AGENT_ON_HOLD"
+    HIGH_VOLUME_OUTBOUND = "HIGH_VOLUME_OUTBOUND"
+    ENHANCED_CONTACT_MONITORING = "ENHANCED_CONTACT_MONITORING"
+    ENHANCED_CHAT_MONITORING = "ENHANCED_CHAT_MONITORING"
+    MULTI_PARTY_CHAT_CONFERENCE = "MULTI_PARTY_CHAT_CONFERENCE"
+    MESSAGE_STREAMING = "MESSAGE_STREAMING"
+
+    __str__ = str.__str__
+
+
+AttributeTypeOrStr: TypeAlias = Annotated[AttributeType | str, open_enum_validator(AttributeType)]

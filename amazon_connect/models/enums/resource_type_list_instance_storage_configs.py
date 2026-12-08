@@ -1,0 +1,27 @@
+from enum import Enum
+from typing import Annotated, TypeAlias
+
+from ...core import open_enum_validator
+
+
+class ResourceTypeListInstanceStorageConfigs(str, Enum):
+    CHAT_TRANSCRIPTS = "CHAT_TRANSCRIPTS"
+    CALL_RECORDINGS = "CALL_RECORDINGS"
+    SCHEDULED_REPORTS = "SCHEDULED_REPORTS"
+    MEDIA_STREAMS = "MEDIA_STREAMS"
+    CONTACT_TRACE_RECORDS = "CONTACT_TRACE_RECORDS"
+    AGENT_EVENTS = "AGENT_EVENTS"
+    REAL_TIME_CONTACT_ANALYSIS_SEGMENTS = "REAL_TIME_CONTACT_ANALYSIS_SEGMENTS"
+    ATTACHMENTS = "ATTACHMENTS"
+    CONTACT_EVALUATIONS = "CONTACT_EVALUATIONS"
+    SCREEN_RECORDINGS = "SCREEN_RECORDINGS"
+    REAL_TIME_CONTACT_ANALYSIS_CHAT_SEGMENTS = "REAL_TIME_CONTACT_ANALYSIS_CHAT_SEGMENTS"
+    REAL_TIME_CONTACT_ANALYSIS_VOICE_SEGMENTS = "REAL_TIME_CONTACT_ANALYSIS_VOICE_SEGMENTS"
+    EMAIL_MESSAGES = "EMAIL_MESSAGES"
+
+    __str__ = str.__str__
+
+
+ResourceTypeListInstanceStorageConfigsOrStr: TypeAlias = Annotated[
+    ResourceTypeListInstanceStorageConfigs | str, open_enum_validator(ResourceTypeListInstanceStorageConfigs)
+]
